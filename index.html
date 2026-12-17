@@ -882,6 +882,61 @@
   html:not(.layout-desktop) .rtable-cell.rtable-long{flex-direction:column;gap:2px;}
   html:not(.layout-desktop) .rtable-cell.rtable-long .rtable-label{max-width:none;flex:none;font-size:11.3px;}
   html:not(.layout-desktop) .rtable-cell.rtable-long .rtable-value{text-align:left !important;font-weight:500;}
+  /* ghi chú cá nhân */
+  .note-box{margin:12px 0 4px;border:1px dashed var(--tiffany-main);border-radius:14px;padding:10px 12px;background:var(--bg-card);}
+  .note-head{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:13px;color:var(--tiffany-dark);margin-bottom:6px;}
+  .note-status{font-size:11px;font-weight:600;color:var(--text-secondary);}
+  .note-box textarea{width:100%;border:1px solid var(--border-color);border-radius:10px;padding:8px 10px;background:var(--bg-primary);color:var(--text-primary);font-size:14px;line-height:1.5;resize:vertical;min-height:52px;font-family:inherit;}
+  .note-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;}
+  .note-actions button{border:1px solid var(--border-color);background:var(--bg-primary);color:var(--tiffany-dark);border-radius:12px;padding:7px 10px;font-size:12px;font-weight:700;cursor:pointer;}
+  .note-list button{font-weight:600;}
+  .note-prev{font-size:12px;color:var(--text-secondary);font-weight:500;}
+  /* tab Công cụ */
+  .tool-bar{display:flex;gap:6px;overflow-x:auto;padding:6px 2px 8px;margin:0 -2px;scrollbar-width:none;position:sticky;top:calc(var(--app-header-h,120px) + var(--chrome-shift,0px));z-index:20;background:var(--bg-primary);transition:top .2s ease;box-shadow:0 6px 8px -8px rgba(0,0,0,.25);}
+  .tool-bar::-webkit-scrollbar{display:none;}
+  .tool-bar button{flex:0 0 auto;display:flex;align-items:center;gap:4px;border:1px solid var(--border-color);background:var(--bg-card);color:var(--text-primary);border-radius:16px;padding:7px 11px;font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap;}
+  .tool-bar button.on{background:var(--tiffany-dark);color:#fff;border-color:var(--tiffany-dark);}
+  .tool-head h2{font-size:17px;color:var(--tiffany-dark);margin-bottom:4px;}
+  .tool-head p{font-size:12.5px;color:var(--text-secondary);line-height:1.5;margin-bottom:8px;}
+  .tool-w{display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:var(--text-secondary);}
+  .tool-w input,.tool-search,.tool-inline input,.tool-inline select{padding:8px 10px;border-radius:9px;border:1px solid var(--border-color);background:var(--bg-primary);color:var(--text-primary);font-size:15px;font-weight:700;}
+  .tool-w input{width:100px;}
+  .tool-inline{display:flex;gap:6px;width:100%;} .inf-f .tool-inline input{flex:1 1 auto;width:auto;min-width:0;} .inf-f .tool-inline select{flex:0 0 86px;width:86px;font-size:13px;padding:8px 4px;}
+  .tool-search{width:100%;margin:10px 0;font-weight:500;font-size:14px;}
+  .tool-card{border:1px solid var(--border-color);border-radius:14px;background:var(--bg-card);margin:10px 0;overflow:hidden;}
+  .tool-card summary{padding:11px 14px;font-weight:800;font-size:14.5px;cursor:pointer;color:var(--text-primary);list-style:none;}
+  .tool-card summary::after{content:'▾';float:right;color:var(--tiffany-main);}
+  .tool-card[open] summary{border-bottom:1px solid var(--border-color);}
+  .tool-card-body{padding:10px 12px;}
+  .tool-link{margin-top:6px;border:1px solid var(--tiffany-main);background:var(--bg-primary);color:var(--tiffany-dark);border-radius:12px;padding:7px 11px;font-weight:700;font-size:12.5px;cursor:pointer;}
+  .tool-note{font-size:11.5px;color:var(--text-secondary);line-height:1.5;margin:10px 2px;}
+  .rn-drug{border:1px solid var(--border-color);border-radius:12px;background:var(--bg-card);padding:9px 11px;margin-bottom:8px;}
+  .rn-name{font-weight:800;color:var(--tiffany-dark);font-size:14px;margin-bottom:5px;} .rn-name span{font-weight:600;color:var(--text-secondary);font-size:11.5px;}
+  .rn-band{display:flex;gap:10px;font-size:12.8px;padding:4px 6px;border-radius:8px;line-height:1.4;} .rn-band span:first-child{flex:0 0 78px;color:var(--text-secondary);font-weight:700;}
+  .rn-band.cur{background:rgba(0,168,150,.16);font-weight:700;}
+  .rn-note{font-size:11.8px;color:var(--text-secondary);margin-top:4px;}
+  .ddi-list{display:flex;flex-direction:column;gap:8px;margin:10px 0;}
+  .ddi-item{border-radius:12px;padding:9px 11px;font-size:13px;line-height:1.5;border:1px solid var(--border-color);background:var(--bg-card);}
+  .ddi-item.s3{border-left:5px solid var(--danger);} .ddi-item.s2{border-left:5px solid var(--warning);} .ddi-item.s1{border-left:5px solid var(--info);}
+  .ddi-pair{font-weight:800;margin-bottom:3px;} .ddi-pair span{font-size:11.5px;font-weight:700;color:var(--text-secondary);display:block;}
+  .ddi-none{margin:10px 0;padding:10px 12px;border-radius:12px;background:var(--tiffany-light);font-size:13px;}
+  .abx-item{padding:8px 0;border-bottom:1px dashed var(--border-color);font-size:13px;line-height:1.5;} .abx-item:last-child{border-bottom:none;}
+  .abx-t{font-weight:800;color:var(--tiffany-dark);} .abx-d{font-size:12px;color:var(--text-secondary);margin-top:2px;} .abx-d a{color:var(--tiffany-dark);font-weight:700;}
+  .bk-import{border:1px solid var(--border-color);background:var(--bg-primary);color:var(--tiffany-dark);border-radius:12px;padding:7px 10px;font-size:12px;font-weight:700;cursor:pointer;}
+  .inf-topmode{margin-bottom:12px;}
+  .fl-card{border:1px solid var(--border-color);border-radius:14px;background:var(--bg-card);padding:12px;box-shadow:var(--card-shadow);}
+  .fl-quick{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px;}
+  .fl-quick button{border:1px dashed var(--tiffany-main);background:var(--bg-primary);color:var(--tiffany-dark);border-radius:12px;padding:5px 10px;font-weight:700;font-size:12.5px;cursor:pointer;}
+  .fl-now{width:100%;padding:9px 10px;border-radius:9px;border:1px solid var(--tiffany-main);background:var(--bg-primary);color:var(--tiffany-dark);font-weight:800;font-size:14px;cursor:pointer;}
+  .fl-time{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px;}
+  .fl-time div{background:var(--bg-card);border:1px solid var(--border-color);border-radius:10px;padding:6px 8px;display:flex;flex-direction:column;gap:2px;}
+  .fl-time span{font-size:11px;color:var(--text-secondary);font-weight:700;}
+  .fl-time b{font-size:16px;color:var(--tiffany-dark);}
+  .fl-tbl td,.fl-tbl th{text-align:center;} .fl-tbl td:first-child,.fl-tbl th:first-child{text-align:left;}
+  /* tối ưu bố cục 12/2026 */
+  html:not(.layout-desktop) .disease-header .disease-toc{display:none;}
+  html.layout-desktop .tool-bar{flex-wrap:wrap;overflow:visible;}
+  html.layout-desktop .inf-wrap{max-width:1040px;}
   .ys-ref{font-size:11px;font-weight:800;color:var(--tiffany-dark);text-decoration:none;margin-left:2px;}
   .ys-ref-list{padding-left:20px;font-size:12.3px;line-height:1.5;}
   .ys-ref-list li{margin-bottom:4px;border-radius:6px;transition:background .3s;}
@@ -954,7 +1009,7 @@
     <div>
       <h1>📘 Sổ tay lâm sàng</h1>
       <div class="sub">Phác đồ điều trị · Thang điểm · ESC/AHA/ADA/GINA/GOLD/ACG</div>
-      <div class="ver-badge">Bản 01/12/2026</div>
+      <div class="ver-badge">Bản 17/12/2026</div>
     </div>
     <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
       <button class="pwa-help-btn" onclick="openPwaGuide()" title="Cài đặt ứng dụng">⬇ Cài app</button>
@@ -969,7 +1024,7 @@
     <button id="tabPhacDo" class="active-main" onclick="switchMainTab('phacdo')" style="flex:1;padding:9px 4px;border-radius:10px;border:none;font-weight:700;font-size:11.5px;cursor:pointer;"><span class="tb-ic">📋</span>Phác đồ</button>
     <button id="tabThangDiem" onclick="switchMainTab('thangdiem')" style="flex:1;padding:9px 4px;border-radius:10px;border:none;font-weight:700;font-size:11.5px;cursor:pointer;"><span class="tb-ic">🧮</span>Thang điểm</button>
     <button id="tabYsite" onclick="switchMainTab('ysite')" style="flex:1;padding:9px 4px;border-radius:10px;border:none;font-weight:700;font-size:11.5px;cursor:pointer;"><span class="tb-ic">💉</span>Y-site</button>
-    <button id="tabInfusion" onclick="switchMainTab('infusion')" title="Tính tốc độ truyền thuốc" style="flex:1;padding:9px 4px;border-radius:10px;border:none;font-weight:700;font-size:11.5px;cursor:pointer;"><span class="tb-ic">💧</span>Tốc độ</button>
+    <button id="tabInfusion" onclick="switchMainTab('infusion')" title="Công cụ: tốc độ truyền, cấp cứu, liều thận, tương tác, kháng sinh, POCUS" style="flex:1;padding:9px 4px;border-radius:10px;border:none;font-weight:700;font-size:11.5px;cursor:pointer;"><span class="tb-ic">🧰</span>Công cụ</button>
     <button id="tabAI" onclick="switchMainTab('ai')" style="flex:1;padding:9px 4px;border-radius:10px;border:none;font-weight:700;font-size:11.5px;cursor:pointer;"><span class="tb-ic">🤖</span>AI Y khoa</button>
   </div>
   <div class="search-wrap" id="globalSearchWrap" style="padding:8px 0 4px;position:relative;">
@@ -993,7 +1048,7 @@
   <div class="section-nav" id="sectionNav"></div>
   <div class="container" id="mainContainer"></div>
   <footer style="text-align:center;font-size:10.5px;color:var(--text-secondary);padding:10px 16px calc(72px + env(safe-area-inset-bottom,0px));">
-    ⚠ Tài liệu tham khảo lâm sàng nhanh — không thay thế phán đoán bác sĩ điều trị.<br>Đối chiếu guideline gốc (ESC/AHA/ADA/GINA/GOLD/KDIGO) trước khi áp dụng · Bản 01/12/2026
+    ⚠ Tài liệu tham khảo lâm sàng nhanh — không thay thế phán đoán bác sĩ điều trị.<br>Đối chiếu guideline gốc (ESC/AHA/ADA/GINA/GOLD/KDIGO) trước khi áp dụng · Bản 17/12/2026
   </footer>
 </div>
 
@@ -2126,7 +2181,7 @@ ${rt(["Class"],[
 },
 {
   spec:"tim_mach", id:"lipid", emoji:"🧈", short:"Lipid", title:"Rối loạn lipid máu",
-  guidelines:["ESC/EAS 2019 + Focused Update 2025","ACC/AHA 2026 Dyslipidemia"],
+  guidelines:["ACC/AHA Multisociety 2026 (Dyslipidemia)","ESC/EAS 2019 + Focused Update 2025","ADA 2027"],
   sections:{
     dinh_nghia:`
       <p>Rối loạn lipid máu là bất thường nồng độ lipoprotein huyết tương (LDL-C, HDL-C, triglyceride, Lp(a)) làm tăng nguy cơ xơ vữa động mạch. <b>LDL-C</b> là mục tiêu điều trị chính.</p>
@@ -2192,16 +2247,34 @@ ${rt(["Class"],[
         ["Cholestyramine","Giảm hấp thu thuốc khác — cách giờ uống"],
         ["<b>Bempedoic acid</b> + Pravastatin/Simvastatin","Giới hạn Pravastatin ≤40mg, Simvastatin ≤20mg khi phối hợp"]
       ])}
+<div class="subhead">🆕 ACC/AHA 2026 — phân tầng PREVENT & đích điều trị (mg/dL)</div>${rt(["Xử trí"],[
+        ["PREVENT 10 năm &lt;3% (thấp)","Lối sống; statin trung bình nếu LDL-C 160–189 hoặc nguy cơ 30 năm ≥10%"],
+        ["3 đến &lt;5% (ranh giới)","Xét yếu tố làm tăng nguy cơ; nếu điều trị: statin trung bình"],
+        ["5 đến &lt;10% (trung bình)","Statin trung bình–cao; CAC giúp quyết định"],
+        ["≥10% (cao)","Statin cường độ cao → ezetimibe → PCSK9 mAb hoặc acid bempedoic nếu chưa đạt đích"]
+      ])}${rt(["LDL-C","non-HDL-C","apoB"],[
+        ["Dự phòng tiên phát, PREVENT &lt;10%","&lt;100","&lt;130","&lt;90"],
+        ["Dự phòng tiên phát, PREVENT ≥10% / ĐTĐ có yếu tố nguy cơ","&lt;70","&lt;100","&lt;70"],
+        ["CAC 100–299 hoặc ≥75 bách phân vị","&lt;70","&lt;100","—"],
+        ["CAC ≥1000","&lt;55","&lt;85","—"],
+        ["ASCVD (không nguy cơ rất cao)","&lt;70 (có thể &lt;55)","&lt;100","—"],
+        ["ASCVD nguy cơ rất cao hoặc kèm CKD","&lt;55","&lt;85","&lt;55"],
+        ["LDL-C ≥190 + tăng cholesterol gia đình có ASCVD","&lt;55","&lt;85","—"]
+      ])}<ul><li><b>Yếu tố làm tăng nguy cơ</b>: Lp(a) ≥50 mg/dL (≈125 nmol/L), apoB ≥120, LDL-C 160–189, TG ≥175 (không đói) hoặc ≥150 (đói), hsCRP ≥2 mg/L nhiều lần.</li><li><b>CAC</b> (nam ≥40, nữ ≥45, nguy cơ ranh giới/trung bình): CAC = 0 → có thể hoãn statin, đánh giá lại sau 3–7 năm; CAC &gt;0 → điều trị (nhất là ≥100).</li><li>Xét nghiệm lipid lại sau 4–12 tuần khi bắt đầu/đổi thuốc, rồi mỗi 6–12 tháng. Lp(a) đo <b>một lần</b> cho mọi người lớn.</li><li>ASCVD + Lp(a) ≥50 mg/dL chưa đạt đích với statin → ưu tiên <b>PCSK9 mAb</b> có bằng chứng giảm biến cố; inclisiran khi không dùng được PCSK9 mAb.</li></ul><div class="score-link-row"><button type="button" class="score-link-btn" onclick="goSmartScale('dlcn')">🧮 DLCN (FH)</button><button type="button" class="score-link-btn" onclick="goSmartScale('ckd_epi')">🧮 eGFR</button></div>
     `,
     khuyen_cao:`
 ${rt(["Class"],[
         ["Statin nền tảng theo nguy cơ",'<span class="badge badge-I">I</span>'],
         ["LDL &lt;55 mg/dL nếu nguy cơ rất cao",'<span class="badge badge-I">I</span>'],
-        ["Thêm <b>ezetimibe</b>/PCSK9i khi chưa đạt đích",'<span class="badge badge-I">I</span>']
+        ["Thêm <b>ezetimibe</b>/PCSK9i khi chưa đạt đích",'<span class="badge badge-I">I</span>'],
+        ["Đo Lp(a) ít nhất một lần ở mọi người lớn","<span class=\"badge badge-I\">I</span>"],
+        ["Dùng PREVENT để ước tính nguy cơ dự phòng tiên phát (30–79 tuổi)","<span class=\"badge badge-I\">I</span>"],
+        ["Đặt đích LDL-C/non-HDL-C theo nhóm nguy cơ (ACC/AHA 2026)","<span class=\"badge badge-I\">I</span>"],
+        ["PCSK9 mAb cho ASCVD kèm Lp(a) ≥50 mg/dL chưa đạt đích","<span class=\"badge badge-IIa\">IIa</span>"]
       ])}
     `
   },
-  source:"2019 ESC/EAS Guidelines + 2025 ESC/EAS Focused Update on dyslipidaemias; 2026 ACC/AHA Dyslipidemia Guideline"
+  source:"2019 ESC/EAS Guidelines + 2025 ESC/EAS Focused Update on dyslipidaemias; 2026 ACC/AHA Dyslipidemia Guideline; 2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia (03/2026) — tóm tắt qua ACC & UIC Drug Information Group"
 },
 {
   spec:"tim_mach", id:"pad", emoji:"🦵", short:"BĐMNB", title:"Bệnh động mạch ngoại biên (PAD)",
@@ -2818,7 +2891,7 @@ ${rt(["Chi tiết"],[
 },
 {
   spec:"noi_tiet", id:"dm", emoji:"🍬", short:"ĐTĐ", title:"Đái tháo đường & Tim mạch",
-  guidelines:["ADA 2026","ESC 2023 DM-CVD","AHA CKM"],
+  guidelines:["ADA 2027","ADA 2026","ESC 2023 DM-CVD","AHA/ACC/ADA/ASN 2026 (CKM)"],
   sections:{
     dinh_nghia:`
       <p>ĐTĐ típ 2 là bệnh chuyển hóa mạn tính do đề kháng <b>insulin</b> và/hoặc suy giảm tiết <b>insulin</b>, làm tăng mạnh nguy cơ bệnh tim mạch do xơ vữa và suy tim.</p>
@@ -2847,11 +2920,21 @@ ${rt(["Chi tiết"],[
       <p>Tiền ĐTĐ: FPG 100–125 mg/dL, HbA1c 5.7–6.4%, hoặc 2h-glucose 140–199 mg/dL. Ở người ĐTĐ cần tầm soát tim mạch bằng ECG, đánh giá nguy cơ, xét nghiệm chức năng thận/albumin niệu định kỳ.</p>
       <div class="score-link-row"><button type="button" class="score-link-btn" onclick="goSmartScale('eag')">🧮 HbA1c ↔ eAG</button></div>`,
     dieu_tri:`
-<div class="subhead">Đích điều trị (ADA 2026 — cá thể hóa)</div>
+<div class="alert-box alert-info"><b>🆕 ADA Standards of Care 2027 (14/12/2026) — điểm mới:</b></div>${rt(["Nội dung"],[
+        ["CGM","Mở rộng chỉ định CGM, kể cả <b>ngay khi chẩn đoán</b> và theo loại thuốc nền; <b>GMI</b> từ CGM dùng thay HbA1c khi HbA1c không có/không tin cậy; chỉ số CGM (TIR, đường huyết trung bình) có thể thay HbA1c để theo dõi"],
+        ["Bơm insulin tự động (AID)","Mở rộng cho ĐTĐ típ 1, một số ĐTĐ típ 2, thai kỳ, người bệnh thận mạn kể cả đang lọc máu"],
+        ["Tim mạch – lipid","Dùng phương trình <b>PREVENT</b>; đo <b>Lp(a)</b>; thêm <b>đích LDL-C, non-HDL-C, apoB</b>; ezetimibe/PCSK9 mAb khi chưa đạt đích"],
+        ["Thận","<b>SGLT2i sớm</b>, kể cả dự phòng tiên phát ở ĐTĐ típ 2 có hoặc có nguy cơ ASCVD; tiếp cận CGM/AID cho người bệnh thận mạn"],
+        ["Béo phì","Mục tiêu giảm cân ban đầu <b>5–7%</b>; ưu tiên thuốc nhóm <b>GLP-1 RA</b> (lợi ích tim–thận–chuyển hóa); cân nhắc GLP-1 RA khi BMI 27–30; không khuyến cáo thực phẩm chức năng giảm cân"],
+        ["MASH","Đánh giá nguy cơ xơ hóa gan (FIB-4 → VCTE), điều trị <b>resmetirom</b>, theo dõi đáp ứng"],
+        ["Insulin","Thêm <b>insulin nền tiêm 1 lần/tuần</b> là một lựa chọn điều trị"],
+        ["Khác","ĐTĐ liên quan suy dinh dưỡng là một típ riêng; tầm soát lo âu, trầm cảm, rối loạn ăn uống, sợ hạ đường huyết; cập nhật khoảng tầm soát võng mạc, điều trị đau thần kinh, chăm sóc bàn chân (đo nhiệt độ từ xa); nội viện: điều chỉnh sớm khi có hạ đường huyết"]
+      ])}<p class="ys-note">Nguồn: thông cáo ADA 14/12/2026 & HCPLive — chưa có ngưỡng số chi tiết; đích lipid theo ACC/AHA 2026 (xem mục Rối loạn lipid). Diabetes Care 2027;50(Suppl 1).</p>
+<div class="subhead">Đích điều trị (ADA 2027 — cá thể hóa)</div>
       ${rt(["Đích thường gặp","Ghi chú"],[
         ["HbA1c","&lt;7% (53 mmol/mol)","Chặt hơn nếu không hạ đường huyết; lỏng hơn người già/suy yếu"],
         ["Huyết áp","&lt;130/80 mmHg","Khi dung nạp"],
-        ["LDL-C","Theo nguy cơ ASCVD","ASCVD: thường &lt;70 mg/dL; statin nền tảng"]
+        ["LDL-C / non-HDL-C / apoB","ĐTĐ không yếu tố nguy cơ: &lt;100 / &lt;130 / &lt;90 mg/dL; có yếu tố nguy cơ hoặc PREVENT ≥10%: &lt;70 / &lt;100 / &lt;70; ASCVD nguy cơ rất cao: &lt;55 / &lt;85 / &lt;55","Theo ACC/AHA 2026 (ADA 2027 thêm đích lipid); statin nền tảng ở 40–75 tuổi"]
       ])}
 
       <div class="subhead">Chọn thuốc theo bệnh đồng mắc — quan trọng hơn “bậc thang HbA1c thuần túy”</div>
@@ -2897,11 +2980,11 @@ ${rt(["Class"],[
       ])}
     `
   },
-  source:"2023 ESC Guidelines on diabetes and cardiovascular disease; ADA Standards of Care in Diabetes 2026; 2026 AHA/ACC/ADA/ASN CKM Syndrome Guideline"
+  source:"American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes—2027 (Diabetes Care 2027;50 Suppl 1; công bố 14/12/2026); 2023 ESC Guidelines on diabetes and cardiovascular disease; ADA Standards of Care in Diabetes 2026; 2026 AHA/ACC/ADA/ASN CKM Syndrome Guideline"
 },
 {
   spec:"noi_tiet", id:"obesity", emoji:"⚖", short:"Béo phì", title:"Béo phì & Hội chứng chuyển hóa",
-  guidelines:["ADA 2026","SELECT/STEP evidence","EASO"],
+  guidelines:["ADA 2027","ADA 2026 (tầm soát & phân giai đoạn béo phì)","ACP 2026 (thuốc điều trị béo phì — living guideline)","SELECT/STEP"],
   sections:{
     dinh_nghia:`
       <div class="subhead">Phân loại BMI</div>
@@ -2961,7 +3044,14 @@ ${rt(["Class"],[
         ["<b>Phentermine/Topiramate</b> ER","3,75/23 mg → 7,5/46 → 15/92 mg/ngày","Chống chỉ định có thai; tăng nhịp tim"],
         ["<b>Orlistat</b>","120 mg × 3/ngày cùng bữa ăn","Phân mỡ; bổ sung vitamin tan trong dầu"]
       ])}
-      <div class="alert-box alert-info"><b>Ngưỡng điều trị:</b> BMI ≥30 (hoặc ≥27 kèm biến chứng); với người châu Á dùng ngưỡng thấp hơn (BMI ≥25 là béo phì theo WHO/WPRO; ≥23 thừa cân). Chống chỉ định GLP-1 RA/tirzepatide: tiền sử ung thư tuyến giáp thể tủy/MEN2, viêm tụy cấp tiền sử; tác dụng phụ buồn nôn, táo bón, sỏi mật; giảm cơ nạc — đảm bảo đạm và tập kháng lực. Phẫu thuật bariatric khi BMI ≥35 (≥32,5 châu Á kèm bệnh đồng mắc) hoặc thất bại điều trị nội.</div>`,
+      <div class="alert-box alert-info"><b>Ngưỡng điều trị:</b> BMI ≥30 (hoặc ≥27 kèm biến chứng); với người châu Á dùng ngưỡng thấp hơn (BMI ≥25 là béo phì theo WHO/WPRO; ≥23 thừa cân). Chống chỉ định GLP-1 RA/tirzepatide: tiền sử ung thư tuyến giáp thể tủy/MEN2, viêm tụy cấp tiền sử; tác dụng phụ buồn nôn, táo bón, sỏi mật; giảm cơ nạc — đảm bảo đạm và tập kháng lực. Phẫu thuật bariatric khi BMI ≥35 (≥32,5 châu Á kèm bệnh đồng mắc) hoặc thất bại điều trị nội.</div>
+<div class="subhead">🆕 Cập nhật 2026–2027</div>${rt(["Khuyến cáo"],[
+        ["ADA 2027","Mục tiêu giảm cân ban đầu <b>5–7%</b>; ưu tiên <b>GLP-1 RA</b> vì lợi ích tim–thận–chuyển hóa; cân nhắc khi BMI 27–30; không dùng thực phẩm chức năng giảm cân"],
+        ["ACP 2026 (living guideline)","Thêm thuốc vào thay đổi lối sống cho người lớn béo phì, hoặc thừa cân có bệnh liên quan cân nặng; <b>semaglutide và tirzepatide là lựa chọn hàng đầu</b>, thuốc khác là thay thế"],
+        ["ADA 2026 — tầm soát & phân giai đoạn","Tầm soát BMI định kỳ, bổ sung vòng eo hoặc tỉ lệ vòng eo/chiều cao (≥0,5) khi phù hợp; kế hoạch cá thể hóa theo giai đoạn"],
+        ["AHA/ACC/ADA/ASN 2026 (CKM)","Lần đầu khuyến cáo thuốc nhóm GLP-1 cho người béo phì và/hoặc ĐTĐ típ 2 kèm yếu tố nguy cơ tim mạch"]
+      ])}
+    `,
     khuyen_cao:`
       ${rt(["Mức"],[
         ["Can thiệp lối sống toàn diện là nền tảng cho mọi bệnh nhân béo phì",'<span class="badge badge-I">I</span>'],
@@ -3031,7 +3121,7 @@ ${rt(["Class"],[
 },
 {
   spec:"ho_hap", id:"asthma", emoji:"🌬", short:"Hen PQ", title:"Hen phế quản",
-  guidelines:["GINA 2025/2026"],
+  guidelines:["GINA 2025/2026","ATS 2026 (ICS dùng khi cần)"],
   sections:{
     dinh_nghia:`
       <p>Hen phế quản là bệnh lý viêm mạn tính đường thở, đặc trưng bởi triệu chứng hô hấp thay đổi theo thời gian/cường độ (khò khè, khó thở, nặng ngực, ho) kèm giới hạn luồng khí thở ra thay đổi.</p>
@@ -3107,6 +3197,12 @@ ${rt(["Chi tiết"],[
         ["<b>MgSO₄</b> TM","2 g trong 20 phút khi nặng/không đáp ứng điều trị ban đầu"],
         ["Ra viện","Triệu chứng cải thiện, PEF &gt;60–80%, SpO₂ &gt;94% khí trời; kê ICS-formoterol, prednisolone 5–7 ngày, tái khám 2–7 ngày"]
       ])}
+<div class="subhead">🆕 ATS 2026 — ICS dùng khi cần (≥12 tuổi)</div>${rt(["Khuyến cáo"],[
+        ["Bậc 1–2","<b>ICS-formoterol khi cần</b> hoặc <b>ICS-SABA khi cần</b> (ví dụ budesonide-albuterol) thay cho SABA đơn độc — mạnh, chứng cứ trung bình"],
+        ["Bậc 1–2 (lựa chọn)","Chỉ dùng ICS-SABA/ICS-formoterol khi cần thay cho ICS hằng ngày + SABA — có điều kiện"],
+        ["Bậc 3–5","<b>MART với ICS-formoterol</b> thay cho ICS-LABA duy trì + SABA — mạnh (&gt;17.000 người bệnh: giảm đợt cấp nặng, nhập viện, corticoid uống)"],
+        ["Đang dùng ICS-LABA duy trì","Thêm ICS vào thuốc cắt cơn (ICS-SABA cố định hoặc bình riêng) thay cho SABA đơn độc — có điều kiện"]
+      ])}
     `,
 khuyen_cao:`
 ${rt(["Class"],[
@@ -3127,11 +3223,11 @@ ${rt(["Class"],[
 },
 {
   spec:"ho_hap", id:"copd", emoji:"🫁", short:"COPD", title:"Bệnh phổi tắc nghẽn mạn tính",
-  guidelines:["GOLD 2026"],
+  guidelines:["GOLD 2027","GOLD 2026"],
   sections:{
     dinh_nghia:`
       <p>COPD là bệnh hô hấp mạn tính đặc trưng bởi triệu chứng hô hấp dai dẳng và giới hạn luồng khí thở ra không hồi phục hoàn toàn, do bất thường đường thở/phế nang, thường liên quan phơi nhiễm khói thuốc, khí độc, bụi nghề nghiệp.</p>
-      <div class="alert-box alert-info"><b>GOLD 2026 điểm mới quan trọng:</b> (1) Nhóm <b>E</b> nay bao gồm bệnh nhân có <b>≥1 đợt cấp trung bình hoặc nặng</b> trong năm trước (trước đây thường ≥2). (2) Mục tiêu điều trị là đạt “low disease activity” (không còn đợt cấp). (3) Thêm biologic: <b>dupilumab</b> và <b>mepolizumab</b> cho COPD có eosinophil cao + đợt cấp tái diễn dù triple therapy. (4) Cập nhật vaccine RSV + cúm.</div>
+      <div class="alert-box alert-info"><b>🆕 GOLD 2027 (11/2026) — điểm mới:</b> (1) <b>Nhóm A: khởi trị bằng LAMA</b> (thay cho "một thuốc giãn phế quản bất kỳ"); dùng thuốc giãn phế quản ngắn khi không có/không đủ khả năng chi trả LAMA. (2) <b>Thuốc sinh học</b>: đang dùng LABA/LAMA/ICS mà vẫn đợt cấp và <b>BCAT máu ≥300/µL</b> → cân nhắc <b>dupilumab</b> (khi có viêm phế quản mạn) hoặc <b>mepolizumab</b> (bất kể viêm phế quản mạn). (3) Cân nhắc <b>CT ngực không cản quang thì hít vào–thở ra ít nhất 1 lần</b> ở mọi người COPD nếu có điều kiện (khí phế thũng, giãn phế quản, nút nhầy, nốt phổi, vôi hóa vành). (4) Khung <b>tiền COPD</b> mới, định nghĩa lại COPD sớm và COPD ở người trẻ; khái niệm <b>"bệnh ổn định"</b>: không đợt cấp, không xấu đi triệu chứng, không suy giảm nhanh chức năng phổi. (5) Mở rộng phần tim mạch (nguy cơ biến cố tim mạch tăng sau đợt cấp), phục hồi chức năng viết lại; vaccine RSV, cúm thế hệ mới; bình hít khí đẩy ít gây ấm toàn cầu.</div><p class="ys-note">GOLD 2026: mục tiêu điều trị là "hoạt động bệnh thấp" (không còn đợt cấp); một đợt cấp vừa/nặng trước khi điều trị duy trì đã làm tăng nguy cơ — tiêu chí nhóm A/B/E được điều chỉnh (đối chiếu bản gốc). Nhóm E kinh điển (GOLD 2023–2025): ≥2 đợt cấp vừa hoặc ≥1 đợt cấp phải nhập viện.</p>
       <div class="subhead">Phân loại mức độ tắc nghẽn (GOLD, sau test giãn phế quản FEV1/FVC&lt;0.7)</div>
       ${rt(["FEV1 (%dự đoán)"],[
         ["GOLD 1 – Nhẹ","≥80%"],
@@ -3159,13 +3255,13 @@ ${rt(["Chi tiết"],[
 
       <div class="subhead">Thuốc duy trì — GOLD 2026</div>
       ${rt(["Hướng xử trí"],[
-        ["Nhóm A","Triệu chứng ít, không đợt cấp đáng kể: bronchodilator (ngắn hoặc dài)"],
+        ["Nhóm A","Triệu chứng ít, không đợt cấp đáng kể: <b>LAMA</b> (GOLD 2027); thuốc giãn phế quản ngắn khi không có LAMA"],
         ["Nhóm B","Khó thở nổi bật: <b>LABA + LAMA</b> khởi đầu"],
         ["Nhóm E","≥1 đợt cấp vừa/nặng năm trước: LABA+LAMA; cân nhắc ICS nếu eos ≥300 hoặc đặc điểm hen"],
         ["Triple therapy","LABA+LAMA+ICS khi vẫn đợt cấp / triệu chứng dù dual, hoặc eos hỗ trợ"],
         ["Roflumilast / <b>azithromycin</b>","Đợt cấp tái phát phenotype viêm phế quản mạn / chọn lọc — theo dõi tác dụng phụ"]
       ])}
-      <p><b>GOLD 2026:</b> ngưỡng escalate là <b>≥1 đợt cấp mức vừa hoặc nặng</b> (không nhất thiết ≥2). Luôn kiểm tra kỹ thuật hít + tuân thủ trước khi đổi thuốc. Có hen/eos cao → không dùng LABA/LAMA thiếu ICS.</p>
+      <p><b>GOLD 2026–2027:</b> mục tiêu leo thang là đạt «hoạt động bệnh thấp» (không còn đợt cấp). Luôn kiểm tra kỹ thuật hít + tuân thủ trước khi đổi thuốc. Có hen/eos cao → không dùng LABA/LAMA thiếu ICS.</p>
 
       <div class="subhead">Đợt cấp</div>
       <ul>
@@ -3195,17 +3291,25 @@ ${rt(["Chi tiết"],[
         ["beta-blocker không chọn lọc","Có thể co thắt phế quản — ưu tiên chọn lọc tim nếu cần"],
         ["Roflumilast + CYP cảm ứng mạnh","Giảm hiệu quả"]
       ])}
+<div class="subhead">🆕 Thuốc sinh học trong COPD (GOLD 2027)</div>${rt(["Liều","Đối tượng"],[
+        ["<b>Dupilumab</b> (anti-IL-4Rα)","300 mg TDD mỗi 2 tuần","Đợt cấp dù LABA/LAMA/ICS + BCAT ≥300/µL + <b>viêm phế quản mạn</b> (BOREAS, NOTUS)"],
+        ["<b>Mepolizumab</b> (anti-IL-5)","100 mg TDD mỗi 4 tuần","Đợt cấp dù điều trị 3 thuốc + BCAT ≥300/µL, bất kể viêm phế quản mạn (MATINEE)"],
+        ["Thuốc đang nghiên cứu","Tozorakimab (anti-IL-33, 2 thử nghiệm pha 3 dương tính), astegolimab (kết quả không đồng nhất)","Chưa đưa vào lưu đồ — chỉ dùng thuốc đã được cấp phép tại địa phương"]
+      ])}<div class="subhead">Theo dõi sau đợt cấp</div><ul><li>Nguy cơ NMCT, đột quỵ, suy tim tăng rõ trong 30–90 ngày sau đợt cấp → tối ưu điều trị tim mạch, cân nhắc troponin/NT-proBNP, ECG khi có triệu chứng.</li><li>Phục hồi chức năng hô hấp trong vòng 4 tuần sau xuất viện; tái khám trong 1–4 tuần; kiểm tra kỹ thuật hít, cai thuốc lá, vaccine.</li></ul>
     `,
 khuyen_cao:`
 ${rt(["Class"],[
         ["Hô hấp ký để xác nhận chẩn đoán",'<span class="badge badge-I">I</span>'],
         ["Bỏ thuốc lá + vaccine (cúm, phế cầu, RSV…)",'<span class="badge badge-I">I</span>'],
         ["LABA+LAMA khởi đầu nhóm B; escalate khi ≥1 đợt cấp vừa/nặng",'<span class="badge badge-I">I</span>'],
-        ["ICS khi eosinophil cao / chồng lấp hen",'<span class="badge badge-IIa">IIa</span>']
+        ["ICS khi eosinophil cao / chồng lấp hen",'<span class="badge badge-IIa">IIa</span>'],
+        ["LAMA khởi trị cho nhóm A (GOLD 2027)","<span class=\"badge badge-I\">I</span>"],
+        ["Dupilumab hoặc mepolizumab khi vẫn đợt cấp dù 3 thuốc và BCAT ≥300/µL","<span class=\"badge badge-IIa\">IIa</span>"],
+        ["CT ngực thì hít vào–thở ra ít nhất một lần ở người COPD (nếu sẵn có)","<span class=\"badge badge-IIb\">IIb</span>"]
       ])}
     `
   },
-  source:"Global Initiative for Chronic Obstructive Lung Disease (GOLD) 2026 Report"
+  source:"Global Initiative for Chronic Obstructive Lung Disease. GOLD 2027 Report (11/2026) — tóm tắt qua Epocrates, HCPLive, Healio; GOLD 2026 Key Changes (10/11/2025); Bhatt SP et al. BOREAS/NOTUS (NEJM 2023–2024); Sciurba FC et al. MATINEE (NEJM 2025)."
 },
 {
   spec:"ho_hap", id:"cap", emoji:"🦠", short:"VPCĐ", title:"Viêm phổi cộng đồng",
@@ -4170,13 +4274,30 @@ ${rt(["Chi tiết"],[
         ["Tetracycline + sữa/sắt/antacid","Giảm hấp thu — cách giờ"],
         ["PPI + <b>clopidogrel</b> (<b>omeprazole</b>)","Ưu tiên <b>pantoprazole</b> nếu cần"]
       ])}
+<div class="subhead">Loét chảy máu (ACG 2021, ESGE)</div>${rt(["Xử trí"],[
+        ["Phân tầng","Glasgow-Blatchford ≤1 → điều trị ngoại trú; nội soi trong <b>24 giờ</b> sau hồi sức"],
+        ["Truyền máu","Hb đích &gt;7 g/dL (8 g/dL nếu bệnh tim mạch)"],
+        ["Trước nội soi","Erythromycin 250 mg TM 30–120 phút trước giúp làm sạch dạ dày; PPI TM có thể dùng trước nội soi"],
+        ["Nội soi","Forrest Ia–IIa → cầm máu kép (kẹp clip, nhiệt, tiêm adrenaline phối hợp)"],
+        ["Sau cầm máu nội soi","PPI liều cao 3 ngày (bolus 80 mg + 8 mg/giờ hoặc bolus ngắt quãng 40 mg ×2–4/ngày), sau đó PPI uống ×2/ngày đến 2 tuần"],
+        ["Chảy máu lại","Nội soi lần 2; thất bại → nút mạch hoặc phẫu thuật"],
+        ["Sau xuất viện","Xét nghiệm & diệt trừ H. pylori; aspirin dự phòng thứ phát: tái dùng sớm (≤3–5 ngày) khi cầm máu ổn"]
+      ])}<div class="subhead">Dự phòng loét do NSAID/aspirin</div>${rt(["Lựa chọn"],[
+        ["Nguy cơ thấp","NSAID liều thấp nhất, thời gian ngắn nhất"],
+        ["Nguy cơ trung bình (≥65 tuổi, liều cao, dùng kèm aspirin/corticoid/kháng đông)","NSAID + PPI, hoặc ức chế COX-2 đơn thuần"],
+        ["Nguy cơ cao (tiền sử loét biến chứng, ≥2 yếu tố)","Tránh NSAID; nếu bắt buộc: celecoxib + PPI; xét nghiệm & diệt H. pylori"],
+        ["Dùng aspirin/DAPT/kháng đông","PPI dự phòng khi có nguy cơ tiêu hóa"]
+      ])}<div class="score-link-row"><button type="button" class="score-link-btn" onclick="goSmartScale('gbs')">🧮 Glasgow-Blatchford</button><button type="button" class="score-link-btn" onclick="goSmartScale('forrest')">🧮 Forrest</button><button type="button" class="score-link-btn" onclick="goSmartScale('rockall')">🧮 Rockall</button><button type="button" class="score-link-btn" onclick="goSmartScale('aims65')">🧮 AIMS65</button></div>
     `,
     khuyen_cao:`
 ${rt(["Class"],[
         ["Xác nhận diệt trừ sau điều trị",'<span class="badge badge-I">I</span>'],
         ["Bismuth quadruple 14 ngày là lựa chọn hàng đầu khi kháng clarithromycin cao / không rõ",'<span class="badge badge-I">I</span>'],
         ["Tránh clarithromycin triple thường quy nếu đã dùng macrolide hoặc kháng địa phương cao",'<span class="badge badge-III">III</span>'],
-        ["Ngừng PPI trước test xác nhận theo hướng dẫn (tránh âm tính giả)",'<span class="badge badge-I">I</span>']
+        ["Ngừng PPI trước test xác nhận theo hướng dẫn (tránh âm tính giả)",'<span class="badge badge-I">I</span>'],
+        ["Nội soi trong 24 giờ cho XHTH trên do loét","<span class=\"badge badge-I\">I</span>"],
+        ["PPI liều cao 3 ngày sau cầm máu nội soi loét nguy cơ cao","<span class=\"badge badge-I\">I</span>"],
+        ["PPI dự phòng khi dùng NSAID ở người nguy cơ cao","<span class=\"badge badge-I\">I</span>"]
       ])}
     `
   },
@@ -4425,7 +4546,7 @@ ${rt(["Class"],[
 },
 {
   spec:"tieu_hoa", id:"masld", emoji:"🧈", short:"MASLD", title:"Gan nhiễm mỡ liên quan rối loạn chuyển hóa (MASLD)",
-  guidelines:["AASLD 2023","EASL-EASD-EASO 2024","Đồng thuận đa hiệp hội 2023 (thuật ngữ MASLD/MetALD)","FDA 2024–2025 (resmetirom, semaglutide)"],
+  guidelines:["AASLD 2023","EASL-EASD-EASO 2024","ADA 2027","Đồng thuận đa hiệp hội 2023 (thuật ngữ MASLD/MetALD)","FDA 2024–2025 (resmetirom, semaglutide)"],
   sections:{
     dinh_nghia:`
       <p><b>MASLD</b> (Metabolic dysfunction-Associated Steatotic Liver Disease) là thuật ngữ mới thay thế NAFLD (2023). Định nghĩa: steatosis gan ≥5% kèm ≥1 yếu tố nguy cơ chuyển hóa (béo phì, ĐTĐ típ 2, tăng huyết áp, rối loạn lipid…) và không có nguyên nhân khác (rượu nặng, virus, thuốc…).</p>
@@ -4484,6 +4605,7 @@ ${rt(["Class"],[
         ["Vitamin E","800 IU/ngày","MASH chứng minh sinh thiết ở người không ĐTĐ (bằng chứng hạn chế)"],
         ["Tirzepatide, SGLT2i","Theo chỉ định ĐTĐ/béo phì","Lợi ích gan đang được xác nhận"]
       ])}<ul><li>Theo dõi đáp ứng: giảm men gan, giảm FIB-4/VCTE sau 12 tháng; ngừng resmetirom nếu không cải thiện.</li><li>Nguy cơ tử vong chính là <b>tim mạch</b> → kiểm soát lipid (statin an toàn), HA, đường huyết, bỏ thuốc lá.</li><li>Xơ gan do MASLD: tầm soát HCC & giãn TM như xơ gan khác; phẫu thuật giảm cân chọn lọc ở xơ gan còn bù.</li></ul>
+<p class="ys-note">ADA 2027: ở người ĐTĐ cần đánh giá nguy cơ xơ hóa gan (FIB-4 → VCTE), cân nhắc resmetirom cho MASH xơ hóa F2–F3 và theo dõi đáp ứng.</p>
     `,
     khuyen_cao:`
       ${rt(["Mức"],[
@@ -5728,7 +5850,7 @@ ${rt(["Chi tiết"],[
 },
 {
   spec:"noi_tiet", id:"gdm", emoji:"🤰", short:"ĐTĐ thai kỳ", title:"Đái tháo đường thai kỳ (GDM)",
-  guidelines:["ADA 2026","FIGO","WHO"],
+  guidelines:["ADA 2027","FIGO","WHO"],
   sections:{
     dinh_nghia:`
       <p>Đái tháo đường được chẩn đoán trong thai kỳ (thường quý 2–3), không phải ĐTĐ rõ trước mang thai. Tăng nguy cơ macrosomia, sản giật, ĐTĐ típ 2 về sau.</p>`,
@@ -6100,12 +6222,20 @@ ${rt(["Điều trị"],[
 },
 {
   spec:"co_xuong_khop", id:"anca_vasculitis", emoji:"🔥", short:"Viêm mạch ANCA", title:"Viêm mạch liên quan ANCA (tóm tắt)",
-  guidelines:["EULAR 2022","ACR/VF 2021"],
+  guidelines:["KDIGO 2024 (ANCA vasculitis)","EULAR 2022","ACR/VF 2021","KDIGO IgAN/IgAV 2025"],
   sections:{
     dinh_nghia:`
-      <p>Nhóm viêm mạch nhỏ: GPA (Wegener), MPA, EGPA. Tổn thương thận (GN tiến triển nhanh), phổi (xuất huyết phế nang), tai mũi họng, thần kinh.</p>`,
+      <p>Nhóm viêm mạch nhỏ: GPA (Wegener), MPA, EGPA. Tổn thương thận (GN tiến triển nhanh), phổi (xuất huyết phế nang), tai mũi họng, thần kinh.</p>
+${rt(["GPA","MPA","EGPA"],[
+        ["Kháng thể","PR3-ANCA (~80%)","MPO-ANCA (~70%)","MPO-ANCA ~30–40%"],
+        ["Đặc trưng","U hạt hoại tử: viêm xoang, mũi yên ngựa, nốt/hang phổi, hẹp hạ thanh môn","Viêm cầu thận tiến triển nhanh, xuất huyết phế nang, bệnh phổi kẽ","Hen, tăng BC ái toan, polyp mũi, viêm đa dây thần kinh, viêm cơ tim"],
+        ["Tái phát","Cao (PR3)","Thấp hơn","Hen/BCAT dai dẳng"]
+      ])}
+    `,
     chan_doan:`
-      <p>ANCA (PR3/MPO); creatinine, nước tiểu; CT ngực; sinh thiết khi cần. Cấp cứu: xuất huyết phổi / suy thận nhanh.</p>`,
+      <p>ANCA (PR3/MPO); creatinine, nước tiểu; CT ngực; sinh thiết khi cần. Cấp cứu: xuất huyết phổi / suy thận nhanh.</p>
+<div class="subhead">Đánh giá ban đầu</div><ul><li>ANCA (ELISA PR3/MPO), creatinine, <b>tổng phân tích nước tiểu</b> (hồng cầu biến dạng, trụ hồng cầu), protein niệu, CTM, CRP, anti-GBM (loại trừ bệnh kép), ANA, C3/C4, cryoglobulin, viêm gan B/C, HIV.</li><li>CT ngực (nốt, xuất huyết phế nang), CT xoang; DLCO tăng gợi ý xuất huyết phế nang.</li><li>Sinh thiết thận khi có tổn thương thận (viêm cầu thận liềm ít miễn dịch); sinh thiết tổn thương dễ tiếp cận khác.</li><li>Đánh giá hoạt động bằng BVAS; nguy cơ suy thận (creatinine, % liềm trên sinh thiết).</li></ul>
+    `,
     dieu_tri:`
 ${rt(["Điều trị"],[
         ["Khởi trị organ-threatening","<b>Rituximab</b> hoặc cyclophosphamide + glucocorticoid (giảm steroid sớm theo protocol hiện đại)"],
@@ -6122,18 +6252,31 @@ ${rt(["Điều trị"],[
         ["<b>Prednisolone</b> (phác đồ giảm liều nhanh PEXIVAS)","50mg/ngày → giảm còn 5mg/ngày vào tuần 25","Giảm liều nhanh hơn nhiều so với phác đồ cũ — giảm biến cố nhiễm trùng mà hiệu quả tương đương"],
         ["TMP-SMX dự phòng PCP","800/160mg (liều kép) × 3 lần/tuần, hoặc 400/80mg hàng ngày","Bắt buộc khi ức chế miễn dịch mạnh (Rituximab/Cyclophosphamide + steroid)"]
       ])}
+<div class="subhead">Cập nhật điều trị (KDIGO 2024, EULAR 2022)</div>${rt(["Nội dung"],[
+        ["Cảm ứng GPA/MPA nặng","Rituximab hoặc cyclophosphamide + glucocorticoid <b>giảm liều nhanh</b> (PEXIVAS); có thể phối hợp rituximab + cyclophosphamide liều thấp khi tổn thương thận nặng"],
+        ["<b>Avacopan</b> (ức chế thụ thể C5a)","30 mg ×2/ngày × 52 tuần — thay thế phần lớn prednisolone, cải thiện eGFR (ADVOCATE); theo dõi men gan"],
+        ["Thay huyết tương","Không thường quy; cân nhắc khi creatinine &gt;3,4 mg/dL (300 µmol/L), lọc máu, xuất huyết phế nang kèm giảm oxy, hoặc dương tính anti-GBM đồng thời"],
+        ["Duy trì","<b>Rituximab 500 mg mỗi 6 tháng</b> (ưu tiên, MAINRITSAN) × 18–48 tháng; azathioprine 1,5–2 mg/kg hoặc methotrexate khi không dùng RTX"],
+        ["EGPA","Không nặng: glucocorticoid + <b>mepolizumab 300 mg TDD mỗi 4 tuần</b> hoặc benralizumab 30 mg mỗi 4 tuần (MANDARA); nặng (tim, thận, thần kinh): cyclophosphamide hoặc rituximab"],
+        ["Dự phòng & hỗ trợ","TMP-SMX dự phòng PCP; vaccine (cúm, phế cầu, zona tái tổ hợp); theo dõi IgG khi dùng RTX dài hạn; kiểm soát HA, ACEi/ARB khi protein niệu"]
+      ])}
     `,
     khuyen_cao:`
       ${rt(["Class"],[
         ["<b>Rituximab</b> hoặc CYC + GC khởi trị organ-threatening",'<span class="badge badge-I">I</span>'],
-        ["Duy trì để giảm tái phát",'<span class="badge badge-I">I</span>']
+        ["Duy trì để giảm tái phát",'<span class="badge badge-I">I</span>'],
+        ["Rituximab hoặc cyclophosphamide + glucocorticoid giảm liều nhanh để cảm ứng","<span class=\"badge badge-I\">I</span>"],
+        ["Avacopan thay thế phần lớn glucocorticoid ở GPA/MPA","<span class=\"badge badge-IIa\">IIa</span>"],
+        ["Rituximab duy trì mỗi 6 tháng","<span class=\"badge badge-I\">I</span>"],
+        ["Thay huyết tương thường quy cho mọi viêm cầu thận ANCA","<span class=\"badge badge-III\">III</span>"],
+        ["Mepolizumab hoặc benralizumab cho EGPA tái phát/không nặng","<span class=\"badge badge-I\">I</span>"]
       ])}`
   },
-  source:"EULAR 2022 AAV; ACR/VF guidelines"
+  source:"EULAR 2022 AAV; ACR/VF guidelines; KDIGO 2024 Clinical Practice Guideline for the Management of ANCA-Associated Vasculitis (Kidney Int 2024); Jayne DRW et al. ADVOCATE (NEJM 2021); Walsh M et al. PEXIVAS (NEJM 2020); Wechsler ME et al. MANDARA (NEJM 2024)"
 },
 {
   spec:"than", id:"dkd", emoji:"🫘", short:"Thận ĐTĐ", title:"Bệnh thận đái tháo đường (DKD)",
-  guidelines:["KDIGO 2022/2024","ADA 2026"],
+  guidelines:["KDIGO 2022/2024","ADA 2027"],
   sections:{
     dinh_nghia:`
       <p>Tổn thương thận do đái tháo đường: albumin niệu và/hoặc giảm eGFR, sau khi loại trừ nguyên nhân khác. Nguyên nhân hàng đầu ESRD ở nhiều quốc gia.</p>`,
@@ -6313,7 +6456,7 @@ ${rt(["Hướng xử trí"],[
 ,
 {
   spec:"noi_tiet", id:"dka_hhs", emoji:"🧪", short:"DKA/HHS", title:"Toan ceton do ĐTĐ (DKA) & Tăng áp lực thẩm thấu tăng đường huyết (HHS)",
-  guidelines:["ADA Standards of Care 2026","Joint British Diabetes Societies"],
+  guidelines:["ADA Standards of Care 2027","Đồng thuận ADA/EASD/JBDS 2024 (tăng đường huyết cấp)"],
   sections:{
     dinh_nghia:`
       <p>DKA và HHS là hai biến chứng cấp tăng đường huyết nặng, cùng phổ bệnh lý do thiếu <b>insulin</b> tuyệt đối/tương đối, có thể chồng lấp.</p>
@@ -8035,7 +8178,16 @@ ${rt(["Hướng xử trí"],[
         ["<b>Viêm gân vôi hóa</b>","Đau cấp dữ dội, X-quang thấy vôi ở gân trên gai."],
         ["<b>Thoái hóa khớp ổ chảo–cánh tay / khớp cùng–đòn</b>","Đau khi xoay, lạo xạo; X-quang."],
         ["<b>Cờ đỏ — loại trừ nguyên nhân nặng</b>","Đau lan ngực/NMCT, u đỉnh phổi (Pancoast), viêm khớp nhiễm khuẩn (sốt, sưng nóng), gãy xương/trật khớp, tổn thương rễ/đám rối thần kinh cổ, bệnh túi mật/cơ hoành."]
-      ])}`,
+      ])}
+<div class="subhead">🔎 Siêu âm khớp vai — dấu hiệu chính</div>${rt(["Hình ảnh"],[
+        ["Bệnh gân chóp xoay","Gân dày, giảm âm, mất cấu trúc sợi; vôi hóa (viêm gân vôi hóa) — cung cấp hướng chọc hút/rửa"],
+        ["Rách bán phần","Vùng giảm/không âm không xuyên suốt bề dày gân (mặt khớp hoặc mặt hoạt dịch)"],
+        ["Rách toàn phần","Khiếm khuyết không âm xuyên suốt bề dày, mất lồi lớp mỡ quanh túi thanh dịch, gân không thấy (rách lớn, co rút)"],
+        ["Hội chứng chèn ép","Động: túi thanh dịch dưới mỏm cùng vai ứ dịch, phồng dưới mỏm cùng khi dạng tay"],
+        ["Đông cứng khớp vai","Dày dây chằng quạ–cánh tay (&gt;3 mm), tăng sinh mạch khoảng gian chóp xoay, hạn chế trượt cơ trên gai"],
+        ["Gân dài nhị đầu","Dịch quanh gân, trật gân khỏi rãnh"]
+      ])}<ul><li>Siêu âm có độ chính xác tương đương MRI cho rách toàn phần gân chóp xoay, rẻ, động học tốt; MRI/MR-arthrography khi nghi tổn thương sụn viền, trước phẫu thuật.</li><li>Cờ đỏ: sốt (viêm khớp nhiễm khuẩn), chấn thương + mất vận động (rách cấp, trật khớp), đau vai trái kèm khó thở/vã mồ hôi (thiếu máu cơ tim), khối u, triệu chứng thần kinh (bệnh rễ cổ C5–C6).</li></ul>
+    `,
     dieu_tri:`
 <ul>
         <li><b>Bệnh lý gân chóp xoay:</b> vật lý trị liệu (bài tập tăng cường/ổn định chóp xoay) là nền tảng điều trị; <b>NSAID</b> hỗ trợ giảm đau ngắn hạn; tiêm corticoid dưới mỏm cùng vai cho trường hợp đau nhiều cản trở tập vật lý trị liệu.</li>
@@ -8059,7 +8211,9 @@ ${rt(["Hướng xử trí"],[
       ${rt(["Mức"],[
         ["Vật lý trị liệu là điều trị nền tảng cho cả bệnh gân và đông cứng khớp vai",'<span class="badge badge-I">I</span>'],
         ["Phẫu thuật ngay khi mới chẩn đoán rách gân bán phần không triệu chứng nặng",'<span class="badge badge-III">III</span>'],
-        ["Tiêm corticoid nội khớp giúp giảm đau giai đoạn sớm của đông cứng khớp vai",'<span class="badge badge-IIa">IIa</span>']
+        ["Tiêm corticoid nội khớp giúp giảm đau giai đoạn sớm của đông cứng khớp vai",'<span class="badge badge-IIa">IIa</span>'],
+        ["Siêu âm là thăm dò hình ảnh đầu tay cho bệnh gân chóp xoay","<span class=\"badge badge-IIa\">IIa</span>"],
+        ["Tiêm corticoid dưới hướng dẫn siêu âm","<span class=\"badge badge-IIa\">IIa</span>"]
       ])}`
   },
   source:"Pieters L et al. Rotator Cuff Disease & Subacromial Pain: Clinical Practice Guideline (JOSPT 2020); AAOS Clinical Practice Guideline on Rotator Cuff Pathology 2019; Challoumas D et al. Frozen shoulder meta-analyses; NICE CKS Shoulder pain"
@@ -8929,7 +9083,7 @@ ${rt(["Hướng xử trí"],[
 },
 {
   spec:"noi_tiet", id:"t1d", emoji:"💉", short:"ĐTĐ típ 1", title:"Đái tháo đường típ 1",
-  guidelines:["ADA Standards of Care 2026","ADA/EASD T1D Consensus 2021"],
+  guidelines:["ADA Standards of Care 2027","ADA/EASD T1D Consensus 2021"],
   sections:{
     dinh_nghia:`
       <p>Phá hủy tế bào beta tự miễn → thiếu insulin tuyệt đối. Có thể khởi phát ở mọi tuổi (≥40% sau 30 tuổi — dễ chẩn đoán nhầm típ 2, bao gồm LADA).</p>
@@ -10337,7 +10491,7 @@ ${rt(["Hướng xử trí"],[
 },
 {
   spec:"tim_mach", id:"ckm", emoji:"🔗", short:"Hội chứng CKM", title:"Hội chứng Tim mạch – Thận – Chuyển hóa (CKM)",
-  guidelines:["AHA Presidential Advisory 2023","AHA PREVENT 2023","AHA/ACC 2025 HTN","ESC/ERA 2026 (CVD–CKD)"],
+  guidelines:["AHA/ACC/ADA/ASN 2026 (CKM)","AHA PREVENT 2023","AHA/ACC 2025 HTN","ESC/ERA 2026 (CVD–CKD)","ADA 2027"],
   sections:{
     dinh_nghia:`
       <p>Rối loạn toàn thân do tương tác giữa <b>béo phì/mỡ nội tạng</b>, <b>đái tháo đường típ 2</b>, <b>bệnh thận mạn</b> và <b>bệnh tim mạch</b> — dẫn tới suy đa cơ quan và tử vong sớm. Khoảng 90% người lớn có ít nhất một thành phần.</p>
@@ -10382,7 +10536,9 @@ ${rt(["Hướng xử trí"],[
         ["<b>Statin</b> (Atorvastatin 20–80 mg; Rosuvastatin 10–40 mg) ± ezetimibe","LDL-C &lt;70 mg/dL (giai đoạn 3–4: &lt;55)","Thận trọng liều rosuvastatin ở CKD nặng/người châu Á"],
         ["<b>Tirzepatide</b> 2,5 → 15 mg TDD mỗi tuần","—","Béo phì + ĐTĐ; giảm cân mạnh"]
       ])}
-      <div class="score-link-row"><button type="button" class="score-link-btn" onclick="goSmartScale('kdigo_cga')">🧮 KDIGO CGA</button><button type="button" class="score-link-btn" onclick="goSmartScale('kfre')">🧮 KFRE</button><button type="button" class="score-link-btn" onclick="goSmartScale('bmi_bsa')">🧮 BMI</button></div>`,
+      <div class="score-link-row"><button type="button" class="score-link-btn" onclick="goSmartScale('kdigo_cga')">🧮 KDIGO CGA</button><button type="button" class="score-link-btn" onclick="goSmartScale('kfre')">🧮 KFRE</button><button type="button" class="score-link-btn" onclick="goSmartScale('bmi_bsa')">🧮 BMI</button></div>
+<div class="subhead">🆕 Guideline CKM đầu tiên (AHA/ACC/ADA/ASN 2026)</div><ul><li>Phân giai đoạn CKM; ước tính nguy cơ 10 & 30 năm bằng <b>PREVENT</b>; dùng <b>cả eGFR và UACR</b> để đánh giá bệnh thận và chỉ định thuốc bảo vệ thận.</li><li>Lần đầu khuyến cáo <b>thuốc nhóm GLP-1</b> cho người béo phì và/hoặc ĐTĐ típ 2 kèm yếu tố nguy cơ tim mạch; thuốc và phẫu thuật chuyển hóa song song thay đổi lối sống.</li><li>Tầm soát yếu tố xã hội (mất an ninh lương thực, nhà ở, tài chính); chỉ định một đầu mối điều phối chăm sóc CKM.</li><li>Dữ liệu còn hạn chế ở suy tim kèm bệnh thận mạn nặng.</li></ul>
+    `,
     khuyen_cao:`
       ${rt(["Mức"],[
         ["Đo UACR + eGFR ở mọi BN THA, ĐTĐ, béo phì, bệnh tim mạch",'<span class="badge badge-I">I</span>'],
@@ -10393,7 +10549,7 @@ ${rt(["Hướng xử trí"],[
         ["Finerenone cho ĐTĐ type 2 kèm albumin niệu","<span class=\"badge badge-I\">I</span>"]
       ])}`
   },
-  source:"Ndumele CE et al. Cardiovascular-Kidney-Metabolic Health: A Presidential Advisory From the AHA (Circulation 2023); Khan SS et al. PREVENT equations (Circulation 2023); 2025 AHA/ACC Hypertension Guideline"
+  source:"Ndumele CE et al. Cardiovascular-Kidney-Metabolic Health: A Presidential Advisory From the AHA (Circulation 2023); Khan SS et al. PREVENT equations (Circulation 2023); 2025 AHA/ACC Hypertension Guideline; 2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of CKM Syndrome (JACC 2026, doi:10.1016/j.jacc.2026.03.056)"
 },
 {
   spec:"tim_mach", id:"ph_lhd", emoji:"🫁", short:"TAP do tim trái", title:"Tăng áp phổi do bệnh tim trái (Nhóm 2)",
@@ -11598,6 +11754,99 @@ ${rt(["Bệnh Wilson","Ứ sắt di truyền (Hemochromatosis)"],[
       ])}`
   },
   source:"Schilsky ML et al. AASLD Practice Guidance: Wilson disease (Hepatology 2022); EASL-ERN Clinical Practice Guidelines on Wilson's disease (J Hepatol 2025); Kowdley KV et al. ACG Clinical Guideline: Hereditary Hemochromatosis (Am J Gastroenterol 2019); EASL CPG on haemochromatosis (J Hepatol 2022)."
+},
+{
+  spec:"tim_mach", id:"chest_pain", emoji:"🫀", short:"Đau ngực cấp", title:"Đau ngực cấp — Tiếp cận tại cấp cứu",
+  guidelines:["AHA/ACC 2021 (Đau ngực)","ESC 2023 (ACS — quy trình 0/1h)","ESC 2024 (Bệnh ĐMC)"],
+  sections:{
+    dinh_nghia:`
+      <p>Đau ngực cấp là lý do đến cấp cứu hàng đầu. Mục tiêu: <b>nhận diện nhanh 6 nguyên nhân đe dọa tính mạng</b>, phân tầng nguy cơ, tránh nhập viện không cần thiết. AHA/ACC 2021 khuyến cáo mô tả đau ngực là <b>"do tim", "có thể do tim"</b> hoặc <b>"không do tim"</b> — tránh từ "không điển hình".</p>
+${rt(["Gợi ý lâm sàng","Xét nghiệm then chốt"],[
+        ["<b>Hội chứng vành cấp</b>","Đau thắt, lan tay/hàm, gắng sức, vã mồ hôi; nữ/ĐTĐ/người già có thể chỉ khó thở, mệt","ECG trong 10 phút, hs-troponin 0/1–2 giờ"],
+        ["<b>Thuyên tắc phổi</b>","Khó thở đột ngột, đau kiểu màng phổi, nhịp nhanh, SpO₂ giảm, yếu tố nguy cơ VTE","Wells/YEARS → D-dimer (theo tuổi) → CTPA"],
+        ["<b>Hội chứng ĐMC cấp</b>","Đau xé, đột ngột cực đại, lan lưng; chênh HA hai tay &gt;20 mmHg, mạch yếu, thiếu sót thần kinh, hở van ĐMC mới","ADD-RS + D-dimer; CTA ĐMC; siêu âm tại giường"],
+        ["<b>Tràn khí màng phổi áp lực</b>","Khó thở, mất rì rào một bên, tụt HA, TM cổ nổi","Lâm sàng; siêu âm (mất trượt màng phổi, điểm phổi)"],
+        ["<b>Chèn ép tim</b>","Tam chứng Beck, mạch nghịch, điện thế thấp","Siêu âm tim tại giường"],
+        ["<b>Vỡ thực quản (Boerhaave)</b>","Sau nôn mạnh, khí dưới da, tràn dịch màng phổi trái","CT có cản quang uống"]
+      ])}`,
+    chan_doan:`
+      <div class="subhead">Quy trình 0/1 giờ hs-troponin (ESC 2023)</div>${rt(["Loại trừ (rule-out)","Xác định (rule-in)"],[
+        ["hs-cTnT (Elecsys, ng/L)","0h &lt;5 (nếu khởi phát &gt;3 giờ) <b>hoặc</b> 0h &lt;12 và Δ1h &lt;3","0h ≥52 <b>hoặc</b> Δ1h ≥5"],
+        ["hs-cTnI (Architect, ng/L)","0h &lt;4 <b>hoặc</b> 0h &lt;5 và Δ1h &lt;2","0h ≥64 <b>hoặc</b> Δ1h ≥6"],
+        ["Vùng quan sát","Không thuộc hai nhóm trên → troponin giờ 3 ± siêu âm tim","Ngưỡng khác nhau giữa các máy — dùng đúng ngưỡng xét nghiệm của bệnh viện"]
+      ])}<ul><li>ECG: STEMI và tương đương (block nhánh trái mới kèm tiêu chuẩn Sgarbossa, ST chênh xuống V1–V3 = NMCT thành sau, sóng de Winter, hội chứng Wellens) → tái tưới máu.</li><li>Troponin tăng không phải luôn là NMCT: viêm cơ tim, PE, suy tim, nhiễm khuẩn huyết, suy thận, bóc tách ĐMC, Takotsubo.</li><li><b>Siêu âm tại giường (POCUS)</b>: rối loạn vận động vùng, tràn dịch màng ngoài tim, thất phải giãn (PE), gốc ĐMC giãn/vạt nội mạc, trượt màng phổi.</li></ul><div class="subhead">Phân tầng nguy cơ sau khi loại trừ NMCT</div>${rt(["Hướng xử trí"],[
+        ["HEART 0–3 + troponin âm (2 lần)","Nguy cơ thấp (MACE 30 ngày &lt;1%) → ra viện, không cần xét nghiệm thêm khẩn (AHA/ACC 2021)"],
+        ["HEART 4–6","Nguy cơ trung bình → CCTA hoặc nghiệm pháp gắng sức có hình ảnh (nội trú ngắn hoặc ngoại trú sớm)"],
+        ["HEART ≥7","Nguy cơ cao → nhập viện, chiến lược xâm lấn"]
+      ])}<div class="score-link-row"><button type="button" class="score-link-btn" onclick="goSmartScale('heart')">🧮 HEART</button><button type="button" class="score-link-btn" onclick="goSmartScale('timi')">🧮 TIMI</button><button type="button" class="score-link-btn" onclick="goSmartScale('grace')">🧮 GRACE</button><button type="button" class="score-link-btn" onclick="goSmartScale('wells_pe')">🧮 Wells PE</button><button type="button" class="score-link-btn" onclick="goSmartScale('perc')">🧮 PERC</button><button type="button" class="score-link-btn" onclick="goSmartScale('years_pe')">🧮 YEARS</button><button type="button" class="score-link-btn" onclick="goSmartScale('addrs')">🧮 ADD-RS</button><button type="button" class="score-link-btn" onclick="goSmartScale('killip')">🧮 Killip</button></div>`,
+    dieu_tri:`
+      ${rt(["Xử trí ban đầu"],[
+        ["STEMI","Kích hoạt can thiệp: PCI thì đầu ≤120 phút từ chẩn đoán (không thể → tiêu sợi huyết trong 10 phút); aspirin 150–300 mg nhai + thuốc ức chế P2Y12 theo chiến lược"],
+        ["NSTE-ACS","Aspirin 150–300 mg; heparin (UFH/enoxaparin/fondaparinux); nitrate khi còn đau (trừ hạ HA, NMCT thất phải, PDE5i); chụp mạch &lt;24 giờ nếu nguy cơ cao, ngay lập tức nếu huyết động/điện học không ổn định"],
+        ["Oxy","Chỉ khi SpO₂ &lt;90% — không thở oxy thường quy"],
+        ["Morphine","Chỉ khi đau nặng không đáp ứng nitrate (làm chậm hấp thu P2Y12 uống)"],
+        ["Thuyên tắc phổi","Kháng đông ngay khi nghi ngờ cao; tiêu sợi huyết khi sốc"],
+        ["Bóc tách ĐMC","Giảm đau opioid, <b>esmolol/labetalol</b> trước (nhịp &lt;60) rồi giãn mạch: HATT đích 100–120 mmHg; type A → phẫu thuật cấp cứu; <b>không</b> dùng kháng đông/kháng tiểu cầu khi chưa loại trừ"],
+        ["Tràn khí áp lực","Chọc kim giải áp khoang liên sườn 4–5 đường nách giữa (người lớn) → dẫn lưu màng phổi"],
+        ["Chèn ép tim","Bù dịch, chọc dẫn lưu màng ngoài tim dưới hướng dẫn siêu âm; tránh thở máy áp lực dương nếu có thể"]
+      ])}<div class="alert-box alert-info"><b>Không do tim nhưng cần điều trị:</b> trào ngược (PPI thử 2–4 tuần), co thắt thực quản, viêm sụn sườn, zona, lo âu/hoảng sợ, viêm màng phổi, viêm phổi — chỉ kết luận sau khi đã loại trừ nguyên nhân nguy hiểm.</div>`,
+    khuyen_cao:`
+      ${rt(["Mức"],[
+        ["ECG 12 chuyển đạo trong 10 phút đầu","<span class=\"badge badge-I\">I</span>"],
+        ["hs-troponin theo quy trình 0/1h hoặc 0/2h","<span class=\"badge badge-I\">I</span>"],
+        ["Dùng thang điểm (HEART) để phân tầng sau khi loại trừ NMCT","<span class=\"badge badge-I\">I</span>"],
+        ["Ra viện không cần xét nghiệm thêm khẩn ở nhóm nguy cơ thấp","<span class=\"badge badge-IIa\">IIa</span>"],
+        ["CCTA cho nguy cơ trung bình không có bệnh mạch vành đã biết","<span class=\"badge badge-IIa\">IIa</span>"],
+        ["Oxy thường quy khi SpO₂ ≥90%","<span class=\"badge badge-III\">III</span>"],
+        ["Kháng đông/kháng tiểu cầu khi chưa loại trừ bóc tách ĐMC ở người nghi ngờ cao","<span class=\"badge badge-III\">III</span>"]
+      ])}`
+  },
+  source:"Gulati M et al. 2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain (Circulation 2021); Byrne RA et al. 2023 ESC Guidelines for ACS (Eur Heart J 2023); Backus BE et al. HEART score (Int J Cardiol 2013); 2024 ESC Guidelines on peripheral arterial and aortic diseases. Ngưỡng troponin phụ thuộc xét nghiệm — đối chiếu máy của bệnh viện."
+},
+{
+  spec:"ho_hap", id:"arf_oxygen", emoji:"🫁", short:"Suy hô hấp cấp/Oxy", title:"Suy hô hấp cấp & Liệu pháp oxy (HFNC, NIV)",
+  guidelines:["ERS 2022 (HFNC)","ERS/ATS 2017 (NIV)","BTS 2017 (Oxy cấp cứu)","BMJ Rapid Recommendations 2018 (Oxy)"],
+  sections:{
+    dinh_nghia:`
+      ${rt(["Tiêu chí","Nguyên nhân thường gặp"],[
+        ["<b>Typ 1 — giảm oxy</b>","PaO₂ &lt;60 mmHg (SpO₂ &lt;90%) khí trời, PaCO₂ bình thường/thấp","Viêm phổi, phù phổi, ARDS, PE, xẹp phổi"],
+        ["<b>Typ 2 — tăng CO₂</b>","PaCO₂ &gt;45 mmHg kèm pH &lt;7,35","Đợt cấp COPD, hen nặng kiệt sức, béo phì giảm thông khí, bệnh thần kinh–cơ, ngộ độc an thần/opioid"],
+        ["Hỗn hợp","Cả hai","Viêm phổi trên nền COPD, suy tim"]
+      ])}<ul><li>Dấu hiệu nặng: nhịp thở &gt;30, co kéo cơ hô hấp phụ, thở nghịch thường, nói từng từ, lơ mơ, SpO₂ &lt;90% dù oxy, tụt HA.</li></ul>`,
+    chan_doan:`
+      <ul><li>Khí máu động mạch (pH, PaO₂, PaCO₂, HCO₃⁻, lactate); P/F = PaO₂/FiO₂; S/F khi không có khí máu.</li><li>X-quang/CT ngực; <b>siêu âm phổi tại giường</b> (đường B lan tỏa = phù phổi/ARDS; đông đặc + khí phế quản đồ động = viêm phổi; mất trượt màng phổi = tràn khí; huyết khối TM sâu + thất phải giãn = PE).</li><li>BNP/NT-proBNP, troponin, procalcitonin, D-dimer theo bệnh cảnh.</li></ul><div class="subhead">Đích SpO₂ (BTS)</div>${rt(["Đích"],[
+        ["Đa số người bệnh cấp tính","94–98% (tránh &gt;96% kéo dài)"],
+        ["Nguy cơ tăng CO₂ (COPD, béo phì, thần kinh–cơ)","<b>88–92%</b>"],
+        ["NMCT, đột quỵ không giảm oxy","Không cần oxy khi SpO₂ ≥90–94%"]
+      ])}<div class="score-link-row"><button type="button" class="score-link-btn" onclick="goSmartScale('abg')">🧮 Khí máu</button><button type="button" class="score-link-btn" onclick="goSmartScale('rox')">🧮 ROX</button><button type="button" class="score-link-btn" onclick="goSmartScale('sf_ratio')">🧮 S/F</button><button type="button" class="score-link-btn" onclick="goSmartScale('news2')">🧮 NEWS2</button><button type="button" class="score-link-btn" onclick="goSmartScale('sofa')">🧮 SOFA</button><button type="button" class="score-link-btn" onclick="goSmartScale('curb65')">🧮 CURB-65</button></div>`,
+    dieu_tri:`
+      <div class="subhead">Thiết bị cung cấp oxy</div>${rt(["Lưu lượng","FiO₂ ước tính"],[
+        ["Gọng mũi","1–6 L/phút","24–44%"],
+        ["Mặt nạ đơn giản","5–10 L/phút","35–55%"],
+        ["Mặt nạ Venturi","Theo màu van","24–60% (cố định — tốt cho COPD)"],
+        ["Mặt nạ có túi dự trữ","10–15 L/phút","60–90%"],
+        ["<b>Oxy dòng cao qua mũi (HFNC)</b>","30–60 L/phút, làm ấm ẩm","21–100%; PEEP thấp, rửa khoảng chết"]
+      ])}<div class="subhead">HFNC — khi nào & theo dõi (ERS 2022)</div><ul><li>Suy hô hấp giảm oxy cấp: <b>HFNC ưu tiên hơn oxy thông thường</b> và hơn NIV (khuyến cáo có điều kiện).</li><li>Khởi đầu 50–60 L/phút, FiO₂ chỉnh đạt SpO₂ đích; <b>chỉ số ROX</b> ≥4,88 ở giờ 2, 6, 12 → khả năng thành công cao; &lt;3,85 → nguy cơ thất bại, cân nhắc đặt nội khí quản sớm (trì hoãn đặt ống làm tăng tử vong).</li><li>Có thể nằm sấp khi tỉnh ở COVID-19 cần HFNC.</li><li>Sau rút ống ở người nguy cơ thấp; xen kẽ NIV ở nguy cơ cao.</li></ul><div class="subhead">Thông khí không xâm lấn (NIV) — ERS/ATS 2017</div>${rt(["Mức / thiết lập"],[
+        ["Đợt cấp COPD pH ≤7,35 + PaCO₂ &gt;45","<b>Khuyến cáo mạnh</b> — giảm đặt ống và tử vong"],
+        ["Phù phổi cấp do tim","CPAP hoặc BiPAP (mạnh)"],
+        ["Suy giảm miễn dịch suy hô hấp sớm, sau phẫu thuật, cai máy COPD","Có điều kiện"],
+        ["Thiết lập ban đầu","IPAP 10–12 cmH₂O, tăng 2–5 mỗi 10–30 phút đến 20–25; EPAP 4–5 (tăng khi giảm oxy/béo phì); mặt nạ mũi–miệng vừa khít"],
+        ["Đánh giá lại","Khí máu sau 1–2 giờ: pH, PaCO₂ không cải thiện, lơ mơ tăng, không dung nạp → đặt nội khí quản"],
+        ["Chống chỉ định","Ngừng thở/ngừng tim, không bảo vệ đường thở, nôn/XHTH trên nặng, sốc không kiểm soát, chấn thương mặt"]
+      ])}<div class="alert-box alert-warn"><b>Đặt nội khí quản khi:</b> ngừng thở/sắp ngừng thở, rối loạn ý thức không bảo vệ đường thở, sốc, thất bại HFNC/NIV, kiệt sức. Thở máy bảo vệ phổi: Vt 6 mL/kg cân nặng lý tưởng, áp lực bình nguyên ≤30 cmH₂O (xem mục ARDS).</div>`,
+    khuyen_cao:`
+      ${rt(["Mức"],[
+        ["Đích SpO₂ 88–92% ở người có nguy cơ tăng CO₂","<span class=\"badge badge-I\">I</span>"],
+        ["NIV cho đợt cấp COPD có toan hô hấp","<span class=\"badge badge-I\">I</span>"],
+        ["CPAP/NIV cho phù phổi cấp do tim","<span class=\"badge badge-I\">I</span>"],
+        ["HFNC thay vì oxy thông thường trong suy hô hấp giảm oxy","<span class=\"badge badge-IIa\">IIa</span>"],
+        ["Theo dõi chỉ số ROX khi dùng HFNC","<span class=\"badge badge-IIa\">IIa</span>"],
+        ["NIV cho suy hô hấp giảm oxy mới (không COPD/không phù phổi) thay HFNC thường quy","<span class=\"badge badge-IIb\">IIb</span>"],
+        ["Trì hoãn đặt nội khí quản khi HFNC/NIV thất bại rõ","<span class=\"badge badge-III\">III</span>"],
+        ["Oxy để đạt SpO₂ &gt;96% kéo dài","<span class=\"badge badge-III\">III</span>"]
+      ])}`
+  },
+  source:"Oczkowski S et al. ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure (Eur Respir J 2022); Rochwerg B et al. ERS/ATS guidelines: noninvasive ventilation for acute respiratory failure (Eur Respir J 2017); O'Driscoll BR et al. BTS guideline for oxygen use in adults (Thorax 2017); Siemieniuk RAC et al. Oxygen therapy for acutely ill medical patients (BMJ 2018); Roca O et al. ROX index (Am J Respir Crit Care Med 2019)."
 }
 ];
 
@@ -11889,6 +12138,7 @@ function toggleCard(card){
 function selectDisease(id){
   activeDiseaseId = (typeof resolveDiseaseId==='function') ? resolveDiseaseId(id) : id;
   try{ localStorage.setItem('yk_last', JSON.stringify({id: activeDiseaseId})); }catch(e){}
+  try{ if(history.replaceState) history.replaceState(null, '', '#d=' + activeDiseaseId); }catch(e){}
   renderDiseaseTabs();
   renderDiseaseContent();
   document.getElementById('mainContainer').scrollIntoView({behavior:'smooth'});
@@ -11922,6 +12172,48 @@ function colorDrugs(root){
     });
   }catch(e){ console.warn('colorDrugs', e); }
 }
+
+/* ===== Ghi chú cá nhân theo bài & liên kết trực tiếp ===== */
+function noteKey(id){ return 'yk_note_' + id; }
+function noteGet(id){ try{ return localStorage.getItem(noteKey(id)) || ''; }catch(e){ return ''; } }
+function noteBoxHtml(id){
+  const v = noteGet(id).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  return '<div class="note-box"><div class="note-head"><span>📝 Ghi chú của tôi</span><span class="note-status" id="noteStatus">' + (v ? 'Đã lưu trên máy này' : '') + '</span></div>' +
+    '<textarea id="noteArea" rows="' + (v ? 4 : 2) + '" placeholder="Phác đồ riêng của khoa, liều hay dùng, kinh nghiệm… (chỉ lưu trên thiết bị này)" oninput="noteSave(\'' + id + '\', this.value)">' + v + '</textarea>' +
+    '<div class="note-actions"><button type="button" onclick="shareDisease(\'' + id + '\')">🔗 Chia sẻ / sao chép liên kết bài này</button>' +
+    '<button type="button" onclick="openNotesList()">🗂 Tất cả ghi chú</button></div></div>';
+}
+let __noteT = null;
+function noteSave(id, val){
+  clearTimeout(__noteT);
+  __noteT = setTimeout(function(){
+    try{ if(val && val.trim()) localStorage.setItem(noteKey(id), val); else localStorage.removeItem(noteKey(id)); }catch(e){}
+    const s = document.getElementById('noteStatus'); if(s) s.textContent = (val && val.trim()) ? '✓ Đã lưu' : '';
+  }, 400);
+}
+function diseaseLink(id){ return location.href.split('#')[0] + '#d=' + encodeURIComponent(id); }
+function shareDisease(id){
+  const d = diseases.find(x => x.id === id); const url = diseaseLink(id);
+  const title = d ? (d.short || d.title) : 'Sổ tay lâm sàng';
+  if(navigator.share && /^https?:/.test(location.protocol)){ navigator.share({title: title, url: url}).catch(function(){}); return; }
+  if(navigator.clipboard){ navigator.clipboard.writeText(url).then(function(){ const s = document.getElementById('noteStatus'); if(s) s.textContent = '✓ Đã sao chép liên kết'; }); }
+}
+function openNotesList(){
+  const items = [];
+  try{ for(let i = 0; i < localStorage.length; i++){ const k = localStorage.key(i); if(k && k.indexOf('yk_note_') === 0){ const id = k.slice(8); const d = diseases.find(x => x.id === id) || diseases.find(x => x.mergedFrom && x.mergedFrom.some(m => m.id === id)); items.push({id: id, d: d, t: localStorage.getItem(k)}); } } }catch(e){}
+  let s = document.getElementById('drugSheet');
+  if(!s){ s = document.createElement('div'); s.id = 'drugSheet'; s.className = 'drug-sheet'; document.body.appendChild(s); s.addEventListener('click', function(e){ if(e.target === s) drugSheetClose(); }); }
+  const esc = function(x){ return String(x||'').replace(/&/g,'&amp;').replace(/</g,'&lt;'); };
+  const body = items.length ? items.map(function(it){ return '<button type="button" onclick="drugSheetClose();goSmartDisease(\'' + it.id + '\')"><b>' + esc(it.d ? (it.d.emoji + ' ' + (it.d.short || it.d.title)) : it.id) + '</b><br><span class="note-prev">' + esc(it.t).slice(0, 120) + '</span></button>'; }).join('') : '<p class="empty-hint">Chưa có ghi chú nào. Gõ vào ô «Ghi chú của tôi» cuối mỗi bài để lưu.</p>';
+  s.innerHTML = '<div class="drug-sheet-card"><div class="drug-sheet-head"><span class="drug-sheet-name">🗂 Ghi chú của tôi (' + items.length + ')</span><button type="button" class="drug-sheet-x" onclick="drugSheetClose()" aria-label="Đóng">✕</button></div><div class="drug-sheet-btns note-list">' + body + '</div></div>';
+  requestAnimationFrame(function(){ s.classList.add('open'); });
+}
+function openFromHash(){
+  const m = (location.hash || '').match(/^#d=([A-Za-z0-9_]+)/);
+  if(m && typeof goSmartDisease === 'function' && (diseases.find(x => x.id === m[1]) || (typeof resolveDiseaseId === 'function' && resolveDiseaseId(m[1]) !== m[1]))){ goSmartDisease(m[1]); return true; }
+  return false;
+}
+window.addEventListener('hashchange', openFromHash);
 
 /* ===== Chạm tên thuốc → thao tác nhanh ===== */
 function drugSheetClose(){ const s = document.getElementById('drugSheet'); if(s) s.classList.remove('open'); }
@@ -11996,6 +12288,7 @@ function renderDiseaseContent(){
   });
 
   html += `<div class="source-note">📚 Nguồn: ${d.source}</div>`;
+  html += noteBoxHtml(d.id);
 
   container.innerHTML = html;
   if(typeof colorDrugs === 'function') colorDrugs(container);
@@ -12899,7 +13192,7 @@ if (typeof CanvasRenderingContext2D !== 'undefined' && !CanvasRenderingContext2D
 if('serviceWorker' in navigator){
   try {
     const swCode = `
-      const CACHE = 'ykhoa-v20261201-1';
+      const CACHE = 'ykhoa-v20261217-1';
       self.addEventListener('install', e => { self.skipWaiting(); });
       self.addEventListener('activate', e => { e.waitUntil(clients.claim()); });
       self.addEventListener('fetch', e => {
@@ -13115,7 +13408,9 @@ function onGlobalSearch(q){
   const tab = window.__mainTab || 'phacdo';
   q = (q == null) ? '' : String(q);
   if(tab === 'infusion'){
-    infSetFilter(q);
+    if(typeof toolPanel !== 'undefined' && toolPanel === 'renal'){ const x = document.getElementById('rnQ'); if(x){ x.value = q; rnUpdate(); } }
+    else if(typeof toolPanel !== 'undefined' && toolPanel === 'ddi'){ const x = document.getElementById('ddiQ'); if(x){ x.value = q; ddiRender(); } }
+    else infSetFilter(q);
     document.getElementById('smartSearchDrop')?.classList.remove('open');
     return;
   }
@@ -13180,6 +13475,21 @@ function onGlobalSearch(q){
   smartSearch(q);
 }
 window.addEventListener('resize', updateAppHeaderOffsets, { passive: true });
+/* Tự đo lại khi chiều cao header/thanh tab thay đổi (font emoji tải muộn, safe-area iPhone, xoay máy) */
+(function(){
+  let raf = 0;
+  const run = function(){ cancelAnimationFrame(raf); raf = requestAnimationFrame(function(){ try{ updateAppHeaderOffsets(); }catch(e){} }); };
+  try{
+    if(window.ResizeObserver){
+      const ro = new ResizeObserver(run);
+      const watch = function(){ ['header','.specialty-tabs-wrapper','.disease-tabs-wrapper','.section-nav','#scoreStickyBar'].forEach(function(sel){ const el = document.querySelector(sel); if(el){ try{ ro.observe(el, {box:'border-box'}); }catch(_){ ro.observe(el); } } }); };
+      if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watch); else watch();
+    }
+  }catch(e){}
+  window.addEventListener('load', run);
+  window.addEventListener('pageshow', run);
+  try{ if(document.fonts && document.fonts.ready) document.fonts.ready.then(run); }catch(e){}
+})();
 window.addEventListener('orientationchange', () => setTimeout(updateAppHeaderOffsets, 200));
 if(window.visualViewport){
   visualViewport.addEventListener('resize', updateAppHeaderOffsets, { passive: true });
@@ -13347,6 +13657,8 @@ function aiSymptomHits(q){
     {re:/ho ra mau|khac ra mau|ho mau/, ids:['tb','bronchiectasis','lung_cancer'], w:40, label:'nguyên nhân ho ra máu'},
     {re:/suy gan cap|suy gan toi cap|acute liver failure|\balf\b|vang da.*(hon me|lu lan|inr)/, ids:['alf','paracetamol','dili'], w:85, label:'suy gan cấp'},
     {re:/wilson|kayser|ceruloplasmin|u sat|hemochromatosis|nhiem sac to sat|ferritin rat cao|bao hoa transferrin/, ids:['wilson_hh'], w:80, label:'Wilson / ứ sắt'},
+    {re:/dau nguc (cap|trai|du doi)|dau that nguc.*(cap|nghi)|tuc nguc|chest pain|heart score/, ids:['chest_pain'], w:110, label:'đau ngực cấp'},
+    {re:/suy ho hap|kho tho cap|giam oxy|spo2 thap|hfnc|oxy dong cao|tho may khong xam lan|\bniv\b|bipap|cpap/, ids:['arf_oxygen'], w:100, label:'suy hô hấp cấp / oxy'},
     {re:/benh gan (do )?ruou|viem gan (do )?ruou|nghien ruou.*(gan|vang da)|uong ruou.*vang da|lille/, ids:['ald'], w:85, label:'bệnh gan do rượu'},
     {re:/raynaud|ngon tay (trang|tim) khi lanh|dau ngon tay doi mau/, ids:['raynaud','ssc','mctd'], w:65, label:'hiện tượng Raynaud'},
     {re:/benh mo lien ket hon hop|\bmctd\b|\buctd\b|anti-?u1 ?rnp|u1rnp|mo lien ket khong biet hoa/, ids:['mctd','sle','ssc'], w:65, label:'MCTD/UCTD'},
@@ -14135,6 +14447,7 @@ document.addEventListener('DOMContentLoaded', () => {
   updateAppHeaderOffsets();
   setTimeout(updateAppHeaderOffsets, 50);
   setTimeout(updateAppHeaderOffsets, 300);
+  setTimeout(function(){ try{ openFromHash(); }catch(e){} }, 120);
 });
 
 /* ========== THANG ĐIỂM MODULE ========== */
@@ -19504,6 +19817,7 @@ function goInfusion(id){
   document.getElementById('smartSearchDrop')?.classList.remove('open');
   const qs = document.getElementById('quickSearch'); if(qs) qs.value='';
   infFilter = '';
+  window.__toolForced = true; window.__toolForced2 = true; if(typeof toolPanel !== 'undefined') toolPanel = 'inf';
   switchMainTab('infusion');
   if(id && infFind(id)) infSelect(id, true);
   window.scrollTo({top:0, behavior:'smooth'});
@@ -19561,6 +19875,465 @@ function infInjectLinks(){
     body.insertBefore(row, body.firstChild);
   }catch(e){ console.warn('infInjectLinks', e); }
 }
+/* ===== Dịch truyền: tốc độ giọt & thời gian ===== */
+const flS = {vol:500, mode:'dur', h:4, m:0, gtt:null, drip:20, start:''};
+function flNow(){ const d = new Date(); return String(d.getHours()).padStart(2,'0') + ':' + String(d.getMinutes()).padStart(2,'0'); }
+function infTop(m){
+  document.getElementById('infModeDrug').classList.toggle('on', m === 'drug');
+  document.getElementById('infModeFluid').classList.toggle('on', m === 'fluid');
+  document.getElementById('infDrugWrap').style.display = m === 'drug' ? '' : 'none';
+  document.getElementById('infFluid').style.display = m === 'fluid' ? '' : 'none';
+  try{ localStorage.setItem('yk_inftop', m); }catch(e){}
+  if(m === 'fluid') flRender();
+}
+function flRender(){
+  const box = document.getElementById('infFluid'); if(!box) return;
+  if(!flS.start) flS.start = flNow();
+  if(typeof infS !== 'undefined' && infS.gtt) flS.drip = infS.gtt;
+  const opt = (v, cur, lab) => '<option value="' + v + '"' + (String(v) === String(cur) ? ' selected' : '') + '>' + lab + '</option>';
+  box.innerHTML = '<div class="inf-head"><h2>🕒 Tính tốc độ giọt & thời gian truyền dịch</h2><p>Quy ước dây truyền <b>20 giọt = 1 mL</b> (có thể đổi). Nhập thể tích và thời gian muốn truyền → ra giọt/phút; hoặc nhập giọt/phút → ra thời gian và giờ kết thúc.</p></div>' +
+   '<div id="calcFl" class="fl-card">' +
+   '<div class="inf-grid">' +
+    '<label class="inf-f"><span>Thể tích dịch (mL)</span><input id="flVol" type="number" inputmode="decimal" min="1" step="any" value="' + flS.vol + '" oninput="flUpd()"></label>' +
+    '<label class="inf-f"><span>Dây truyền</span><select id="flDrip" onchange="flUpd()">' + opt(20,flS.drip,'20 giọt/mL') + opt(15,flS.drip,'15 giọt/mL') + opt(10,flS.drip,'10 giọt/mL') + opt(60,flS.drip,'60 giọt/mL (vi giọt)') + '</select></label>' +
+   '</div>' +
+   '<div class="fl-quick">' + [100,250,500,1000].map(v => '<button type="button" onclick="document.getElementById(\'flVol\').value=' + v + ';flUpd()">' + v + ' mL</button>').join('') + '</div>' +
+   '<div class="inf-modes"><button type="button" id="flM1" class="' + (flS.mode==='dur'?'on':'') + '" onclick="flMode(\'dur\')">Thời gian → giọt/phút</button><button type="button" id="flM2" class="' + (flS.mode==='gtt'?'on':'') + '" onclick="flMode(\'gtt\')">Giọt/phút → thời gian</button></div>' +
+   (flS.mode === 'dur'
+     ? '<div class="inf-grid"><label class="inf-f"><span>Thời gian truyền (giờ)</span><input id="flH" type="number" inputmode="numeric" min="0" step="1" value="' + flS.h + '" oninput="flUpd()"></label><label class="inf-f"><span>+ phút</span><input id="flMin" type="number" inputmode="numeric" min="0" max="59" step="5" value="' + flS.m + '" oninput="flUpd()"></label></div>'
+     : '<div class="inf-grid"><label class="inf-f"><span>Tốc độ (giọt/phút)</span><input id="flGtt" type="number" inputmode="decimal" min="1" step="1" value="' + (flS.gtt || 40) + '" oninput="flUpd()"></label><label class="inf-f"><span>hoặc mL/giờ</span><input id="flMlh" type="number" inputmode="decimal" min="0" step="any" placeholder="tùy chọn" oninput="flFromMlh(this.value)"></label></div>') +
+   '<div class="inf-grid"><label class="inf-f"><span>Giờ bắt đầu</span><input id="flStart" type="time" value="' + flS.start + '" oninput="flUpd()"></label><label class="inf-f"><span>&nbsp;</span><button type="button" class="fl-now" onclick="document.getElementById(\'flStart\').value=flNow();flUpd()">⏱ Bây giờ</button></label></div>' +
+   '<div id="flOut"></div></div>' +
+   '<div class="inf-sec"><div class="inf-sec-title">📈 Bảng tra nhanh (dây ' + flS.drip + ' giọt/mL)</div><div id="flTable"></div></div>' +
+   '<p class="tool-note">Công thức: giọt/phút = thể tích (mL) × số giọt/mL ÷ thời gian (phút). mL/giờ = giọt/phút × 60 ÷ số giọt/mL (dây 20 giọt: mL/giờ = giọt/phút × 3). Truyền trọng lực dao động theo độ cao chai, tư thế, kim — kiểm tra lại sau 15–30 phút.</p>';
+  flUpd();
+}
+function flMode(m){ flSave(); flS.mode = m; flRender(); }
+function flSave(){
+  const g = id => document.getElementById(id);
+  if(g('flVol')) flS.vol = parseFloat(g('flVol').value) || 0;
+  if(g('flDrip')) flS.drip = parseInt(g('flDrip').value) || 20;
+  if(g('flH')) flS.h = parseFloat(g('flH').value) || 0;
+  if(g('flMin')) flS.m = parseFloat(g('flMin').value) || 0;
+  if(g('flGtt')) flS.gtt = parseFloat(g('flGtt').value) || 0;
+  if(g('flStart')) flS.start = g('flStart').value;
+}
+function flFromMlh(v){ const r = parseFloat(v); if(r > 0){ const d = parseInt(document.getElementById('flDrip').value) || 20; document.getElementById('flGtt').value = +(r * d / 60).toFixed(1); flUpd(true); } }
+function flFmtDur(min){ if(!isFinite(min) || min <= 0) return '—'; const hh = Math.floor(min / 60), mm = Math.round(min - hh * 60); return (hh ? hh + ' giờ ' : '') + (mm ? mm + ' phút' : (hh ? '' : '0 phút')); }
+function flEnd(start, min){
+  if(!start || !isFinite(min)) return '—';
+  const p = start.split(':'); const d = new Date(); d.setHours(+p[0], +p[1], 0, 0);
+  const e = new Date(d.getTime() + min * 60000);
+  const days = Math.round((new Date(e.getFullYear(), e.getMonth(), e.getDate()) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 86400000);
+  return String(e.getHours()).padStart(2,'0') + ':' + String(e.getMinutes()).padStart(2,'0') + (days > 0 ? ' (+' + days + ' ngày)' : '');
+}
+function flUpd(keepMlh){
+  flSave();
+  const out = document.getElementById('flOut'), tb = document.getElementById('flTable'); if(!out) return;
+  const V = flS.vol, D = flS.drip; let min = NaN, gtt = NaN;
+  if(flS.mode === 'dur'){ min = flS.h * 60 + flS.m; if(min > 0 && V > 0) gtt = V * D / min; }
+  else { gtt = flS.gtt; if(gtt > 0 && V > 0) min = V * D / gtt; if(!keepMlh){ const m = document.getElementById('flMlh'); if(m && gtt > 0) m.value = +(gtt * 60 / D).toFixed(1); } }
+  const mlh = gtt * 60 / D;
+  const warn = [];
+  if(isFinite(gtt) && gtt > 0 && gtt < 6) warn.push('⚠️ &lt;6 giọt/phút: khó đếm và không ổn định — dùng máy truyền dịch/bơm tiêm.');
+  if(isFinite(gtt) && gtt > 150 && D < 60) warn.push('⚠️ &gt;150 giọt/phút gần như chảy tia — dùng máy truyền hoặc dây khác.');
+  if(isFinite(mlh) && mlh > 500) warn.push('⚠️ Tốc độ &gt;500 mL/giờ: chỉ dùng khi hồi sức (sốc, mất dịch nhiều); thận trọng suy tim, suy thận, người già.');
+  out.innerHTML = (isFinite(gtt) && gtt > 0 && isFinite(min)) ?
+    '<div class="inf-result"><div class="inf-big"><b>' + (gtt >= 10 ? Math.round(gtt) : +gtt.toFixed(1)) + '</b> giọt/phút</div>' +
+    '<div class="inf-gtt">≈ <b>' + +mlh.toFixed(1) + '</b> mL/giờ · ' + +(gtt / 60).toFixed(2) + ' giọt/giây (1 giọt mỗi ' + +(60 / gtt).toFixed(1) + ' giây)</div>' +
+    '<div class="fl-time"><div><span>Thời gian</span><b>' + flFmtDur(min) + '</b></div><div><span>Bắt đầu</span><b>' + (flS.start || '—') + '</b></div><div><span>Kết thúc dự kiến</span><b>' + flEnd(flS.start, min) + '</b></div></div>' +
+    warn.map(w => '<div class="inf-warn">' + w + '</div>').join('') + '</div>'
+    : '<div class="inf-warn">Nhập thể tích và ' + (flS.mode === 'dur' ? 'thời gian' : 'số giọt/phút') + '.</div>';
+  if(tb){
+    const vols = [100, 250, 500, 1000], hrs = [0.5, 1, 2, 4, 6, 8, 12, 24];
+    tb.innerHTML = '<div class="inf-tablewrap"><table class="inf-tbl fl-tbl"><thead><tr><th>Thời gian</th>' + vols.map(v => '<th>' + v + ' mL</th>').join('') + '</tr></thead><tbody>' +
+      hrs.map(hh => '<tr><td>' + (hh < 1 ? '30 phút' : hh + ' giờ') + '</td>' + vols.map(v => { const g = v * D / (hh * 60); return '<td><b>' + (g >= 10 ? Math.round(g) : +g.toFixed(1)) + '</b></td>'; }).join('') + '</tr>').join('') +
+      '</tbody></table></div><div class="inf-legend">Đơn vị: giọt/phút với dây ' + D + ' giọt/mL.</div>';
+  }
+}
+
+/* ===================== TAB CÔNG CỤ ===================== */
+const TOOL_PANELS = [
+  ['inf','💧','Tốc độ truyền'], ['er','🚨','Cấp cứu nhanh'], ['renal','🫘','Liều theo thận'],
+  ['ddi','⚠️','Tương tác thuốc'], ['abx','🦠','Kháng sinh'], ['pocus','🔎','POCUS'], ['backup','💾','Sao lưu']
+];
+let toolPanel = 'inf';
+function toolInit(){
+  const bar = document.getElementById('toolBar');
+  if(bar && !bar.dataset.ready){ bar.dataset.ready = '1';
+    bar.innerHTML = TOOL_PANELS.map(p => '<button type="button" data-p="' + p[0] + '" onclick="toolShow(\'' + p[0] + '\')"><span>' + p[1] + '</span>' + p[2] + '</button>').join(''); }
+  try{ const sp = localStorage.getItem('yk_toolp'); if(sp && TOOL_PANELS.some(p => p[0] === sp) && !window.__toolForced) toolPanel = sp; }catch(e){}
+  window.__toolForced = false;
+  toolShow(toolPanel, true);
+}
+function toolShow(p, silent){
+  toolPanel = p;
+  document.querySelectorAll('#toolBar button').forEach(b => b.classList.toggle('on', b.dataset.p === p));
+  TOOL_PANELS.forEach(x => { const el = document.getElementById('tp_' + x[0]); if(el) el.style.display = (x[0] === p) ? '' : 'none'; });
+  try{ localStorage.setItem('yk_toolp', p); }catch(e){}
+  if(p === 'inf' && typeof infInit === 'function'){ infInit(); let tm = 'drug'; try{ tm = window.__toolForced2 ? 'drug' : (localStorage.getItem('yk_inftop') || 'drug'); }catch(e){} window.__toolForced2 = false; infTop(tm); }
+  if(p === 'er') erRender();
+  if(p === 'renal') rnRender();
+  if(p === 'ddi') ddiRender();
+  if(p === 'abx') abxRender();
+  if(p === 'pocus') pocusRender();
+  if(p === 'backup') bkRender();
+  if(!silent){ const bar = document.getElementById('toolBar'); if(bar) bar.querySelector('button.on')?.scrollIntoView({inline:'center', block:'nearest'}); window.scrollTo({top:0}); }
+}
+function tEsc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+function tRound(x, d){ const m = Math.pow(10, d || 0); return Math.round(x * m) / m; }
+function tWeight(){ try{ const w = parseFloat(localStorage.getItem('inf_w')); return w > 0 ? w : 70; }catch(e){ return 70; } }
+function tSetWeight(v){ const w = parseFloat(v); if(w > 0){ try{ localStorage.setItem('inf_w', w); }catch(e){} if(typeof infS !== 'undefined') infS.w = w; } }
+
+/* ---------- 1. Thẻ cấp cứu nhanh (liều theo cân nặng) ---------- */
+const ER_CARDS = [
+ {id:'acls', t:'❤️‍🩹 Ngừng tuần hoàn (ACLS)', d:'diseases:acls', rows:w=>[
+   ['Adrenalin','1 mg TM/XT mỗi 3–5 phút (rung thất/nhanh thất vô mạch: sau lần sốc thứ 2; vô tâm thu/PEA: càng sớm càng tốt)'],
+   ['Amiodaron','300 mg TM bolus sau sốc thứ 3; liều 2: 150 mg'],
+   ['Lidocain (thay amiodaron)','1–1,5 mg/kg = <b>' + tRound(w*1,0) + '–' + tRound(w*1.5,0) + ' mg</b>; liều thêm 0,5–0,75 mg/kg (tối đa 3 mg/kg = ' + tRound(w*3,0) + ' mg)'],
+   ['Sốc điện','Hai pha 120–200 J (theo máy), các lần sau bằng hoặc cao hơn'],
+   ['Nguyên nhân hồi phục','5H: thiếu oxy, giảm thể tích, H⁺ toan, tăng/hạ K, hạ thân nhiệt · 5T: tràn khí áp lực, chèn ép tim, độc chất, huyết khối phổi, huyết khối mạch vành'],
+   ['Calci (tăng K⁺/ngộ độc chẹn Ca)','Calci clorid 10% 10 mL hoặc calci gluconat 10% 30 mL TM'],
+   ['Natri bicarbonat (tăng K⁺, ngộ độc TCA)','1 mEq/kg = <b>' + tRound(w,0) + ' mEq</b> TM']]},
+ {id:'ana', t:'🐝 Sốc phản vệ', d:'anaphylaxis', rows:w=>[
+   ['<b>Adrenalin TIÊM BẮP</b> (1 mg/mL)','0,01 mg/kg, tối đa 0,5 mg = <b>' + Math.min(tRound(w*0.01,2),0.5) + ' mg (' + Math.min(tRound(w*0.01,2),0.5) + ' mL)</b> mặt trước ngoài đùi; nhắc lại mỗi 5 phút'],
+   ['Dịch','NaCl 0,9%/Ringer 20 mL/kg = <b>' + tRound(w*20,-1) + ' mL</b> nhanh khi tụt HA'],
+   ['Adrenalin truyền (không đáp ứng 2 liều IM)','0,05–0,1 µg/kg/phút = ' + tRound(w*0.05*60/1000,2) + '–' + tRound(w*0.1*60/1000,2) + ' mg/giờ → dùng tab Tốc độ truyền'],
+   ['Đang dùng chẹn beta, kháng trị','Glucagon 1–5 mg TM trong 5 phút, sau đó 5–15 µg/phút'],
+   ['Hỗ trợ','Thở oxy; salbutamol khí dung khi co thắt; kháng histamin, corticoid chỉ là điều trị bổ sung (không thay adrenalin)'],
+   ['Theo dõi','≥6–12 giờ (phản ứng hai pha); kê bút tiêm adrenalin khi ra viện']]},
+ {id:'hyperk', t:'🍌 Tăng kali máu nặng', d:'hyperK', rows:w=>[
+   ['Ổn định màng tim (ECG thay đổi hoặc K⁺ ≥6,5)','<b>Calci gluconat 10% 30 mL</b> TM 5–10 phút (hoặc calci clorid 10% 10 mL qua TM lớn); lặp lại sau 5–10 phút nếu ECG chưa cải thiện'],
+   ['Insulin + glucose','Insulin nhanh 10 U TM + glucose 25 g (50 mL G50% hoặc 125 mL G20%); đường huyết &lt;7 mmol/L: thêm glucose 10% 50 mL/giờ × 5 giờ; theo dõi đường huyết mỗi giờ × 6 giờ'],
+   ['Salbutamol khí dung','10–20 mg (hỗ trợ insulin)'],
+   ['Natri bicarbonat','Chỉ khi toan chuyển hóa: 8,4% 50–100 mL TM'],
+   ['Thải K⁺','Natri zirconi cyclosilicat 10 g ×3/ngày; patiromer 8,4 g/ngày; furosemid nếu còn tiểu; <b>lọc máu</b> khi kháng trị/suy thận']]},
+ {id:'hypo', t:'🍬 Hạ đường huyết', d:'hypoglycemia', rows:w=>[
+   ['Tỉnh, nuốt được','15–20 g glucose uống; kiểm tra lại sau 15 phút'],
+   ['Không uống được','Glucose 10% 150–200 mL (15–20 g) TM nhanh, hoặc G50% 50 mL (25 g) qua TM lớn; lặp lại theo đường huyết'],
+   ['Chưa có đường truyền','Glucagon 1 mg TB/TDD (hoặc glucagon xịt mũi 3 mg)'],
+   ['Do sulfonylurê / insulin tác dụng dài','Truyền glucose 10% duy trì, theo dõi ≥24 giờ; octreotide 50 µg TDD mỗi 6–12 giờ khi hạ đường huyết do sulfonylurê tái diễn'],
+   ['Nghiện rượu/suy dinh dưỡng','Thiamine 100–200 mg TM trước hoặc cùng lúc glucose']]},
+ {id:'seiz', t:'⚡ Trạng thái động kinh', d:'', rows:w=>[
+   ['0–5 phút','ABC, oxy, đường huyết mao mạch (glucose nếu &lt;3,5 mmol/L + thiamine)'],
+   ['5–20 phút: benzodiazepine','Lorazepam 0,1 mg/kg TM (tối đa 4 mg) = <b>' + Math.min(tRound(w*0.1,1),4) + ' mg</b>, có thể lặp 1 lần · hoặc diazepam 0,15–0,2 mg/kg TM (tối đa 10 mg) = <b>' + Math.min(tRound(w*0.2,1),10) + ' mg</b> · hoặc midazolam TB 10 mg (&gt;40 kg; 5 mg nếu 13–40 kg)'],
+   ['20–40 phút: thuốc hàng 2 (chọn 1)','Levetiracetam 60 mg/kg (tối đa 4.500 mg) = <b>' + Math.min(tRound(w*60,-1),4500) + ' mg</b> · valproat 40 mg/kg (tối đa 3.000 mg) = <b>' + Math.min(tRound(w*40,-1),3000) + ' mg</b> · fosphenytoin 20 mg PE/kg (tối đa 1.500 mg PE) = <b>' + Math.min(tRound(w*20,-1),1500) + ' mg PE</b>'],
+   ['&gt;40 phút: kháng trị','Đặt nội khí quản; midazolam truyền 0,2 mg/kg bolus rồi 0,05–2 mg/kg/giờ, hoặc propofol, ketamin; EEG liên tục'],
+   ['Lưu ý','Valproat tránh ở thai phụ, bệnh gan, ty thể; fosphenytoin: theo dõi HA, ECG']]},
+ {id:'opioid', t:'💤 Ngộ độc opioid', d:'', rows:w=>[
+   ['Naloxon','0,04–0,4 mg TM, tăng dần mỗi 2–3 phút đến khi thở đủ (tới 2 mg; có thể 10 mg); TB/xịt mũi 4 mg khi chưa có đường truyền'],
+   ['Truyền duy trì','2/3 tổng liều đã đáp ứng mỗi giờ (opioid tác dụng dài: methadon, buprenorphin)'],
+   ['Mục tiêu','Nhịp thở &gt;10–12, SpO₂ ≥92% — không cần tỉnh hoàn toàn (tránh hội chứng cai cấp)'],
+   ['Theo dõi','≥4–6 giờ sau liều cuối; lâu hơn với dạng phóng thích kéo dài']]},
+ {id:'asth', t:'🌬 Hen / COPD cấp nặng', d:'asthma', rows:w=>[
+   ['Salbutamol','Khí dung 2,5–5 mg mỗi 20 phút × 3 (hoặc liên tục 10–15 mg/giờ) hoặc MDI 4–10 nhát qua buồng đệm'],
+   ['Ipratropium','0,5 mg khí dung mỗi 20 phút × 3'],
+   ['Corticoid','Prednisolon 40–50 mg uống hoặc methylprednisolon 40–80 mg TM'],
+   ['MgSO₄','2 g TM trong 20 phút (hen nặng)'],
+   ['COPD tăng CO₂','Oxy đích SpO₂ 88–92%; NIV khi pH ≤7,35 và PaCO₂ &gt;45']]},
+ {id:'ape', t:'🫁 Phù phổi cấp', d:'hf', rows:w=>[
+   ['Nitroglycerin','0,4 mg ngậm dưới lưỡi mỗi 5 phút (HATT &gt;110); truyền 10–20 µg/phút, tăng dần (tab Tốc độ truyền)'],
+   ['Furosemid','TM 1–2,5 × liều uống hằng ngày; chưa dùng: 40 mg TM; đánh giá natri niệu sau 2 giờ (&lt;50–70 mmol/L → tăng liều)'],
+   ['Hỗ trợ hô hấp','CPAP/NIV sớm khi suy hô hấp'],
+   ['Tụt HA/sốc tim','Không dùng nitrat; noradrenalin ± dobutamin; siêu âm tim tại giường']]},
+ {id:'brady', t:'🐢 Nhịp chậm có triệu chứng', d:'brady', rows:w=>[
+   ['Atropin','1 mg TM mỗi 3–5 phút, tối đa 3 mg (ít hiệu quả ở block độ cao dưới nút/ghép tim)'],
+   ['Không đáp ứng','Dopamin 5–20 µg/kg/phút hoặc adrenalin 2–10 µg/phút (tab Tốc độ truyền); tạo nhịp qua da/qua TM'],
+   ['Tìm nguyên nhân','Tăng K⁺, ngộ độc chẹn beta/chẹn Ca/digoxin, NMCT thành dưới, suy giáp, tăng áp lực nội sọ'],
+   ['Ngộ độc chẹn beta/chẹn Ca','Calci, glucagon, insulin liều cao (1 U/kg bolus = <b>' + tRound(w,0) + ' U</b> rồi 1 U/kg/giờ + glucose)']]},
+ {id:'rsi', t:'🫁 Đặt nội khí quản nhanh (RSI)', d:'', rows:w=>[
+   ['Ketamin','1–2 mg/kg TM = <b>' + tRound(w*1,0) + '–' + tRound(w*2,0) + ' mg</b> (ưu tiên khi tụt HA, hen)'],
+   ['Etomidat','0,3 mg/kg = <b>' + tRound(w*0.3,0) + ' mg</b>'],
+   ['Propofol','1–1,5 mg/kg = <b>' + tRound(w*1,0) + '–' + tRound(w*1.5,0) + ' mg</b> (giảm liều khi huyết động không ổn)'],
+   ['Rocuronium','1,2 mg/kg = <b>' + tRound(w*1.2,0) + ' mg</b> (giải giãn cơ: sugammadex 16 mg/kg = ' + tRound(w*16,-1) + ' mg)'],
+   ['Succinylcholin','1,5 mg/kg = <b>' + tRound(w*1.5,0) + ' mg</b> — CCĐ: tăng K⁺, bỏng/chấn thương &gt;24–72 giờ, bệnh thần kinh–cơ'],
+   ['Sau đặt ống','An thần duy trì (propofol, midazolam, fentanyl); kiểm tra EtCO₂']]},
+ {id:'varices', t:'🩸 XHTH do vỡ giãn TM thực quản', d:'cirrhosis', rows:w=>[
+   ['Thuốc co mạch (bắt đầu ngay)','Terlipressin 2 mg TM mỗi 4 giờ → 1 mg mỗi 4 giờ sau cầm máu; hoặc octreotide 50 µg TM → 50 µg/giờ × 2–5 ngày'],
+   ['Kháng sinh dự phòng','Ceftriaxon 1 g/ngày TM (2–3 ngày theo ACG 2026, tối đa 7 ngày)'],
+   ['Truyền máu','Hạn chế, Hb đích 7–8 g/dL; không truyền huyết tương chỉ để sửa INR'],
+   ['Nội soi','Trong 12 giờ (thắt vòng); erythromycin 250 mg TM 30–120 phút trước nội soi'],
+   ['TIPS sớm','Child C 10–13 hoặc Child B &gt;7 chảy máu đang hoạt động — trong 72 giờ']]},
+ {id:'nac', t:'💊 Ngộ độc paracetamol — NAC', d:'paracetamol', rows:w=>{ const ww = Math.min(w,100); return [
+   ['NAC túi 1','200 mg/kg trong 4 giờ = <b>' + tRound(ww*200,-1) + ' mg</b> (tính tối đa 100 kg)'],
+   ['NAC túi 2','100 mg/kg trong 16 giờ = <b>' + tRound(ww*100,-1) + ' mg</b>'],
+   ['Phác đồ 3 túi (thay thế)','150 mg/kg/1 giờ (' + tRound(ww*150,-1) + ' mg) → 50 mg/kg/4 giờ (' + tRound(ww*50,-1) + ' mg) → 100 mg/kg/16 giờ'],
+   ['Than hoạt','1 g/kg (tối đa 50 g) = <b>' + Math.min(tRound(w,0),50) + ' g</b> trong 1–2 giờ đầu']]; }}
+];
+function erRender(){
+  const box = document.getElementById('tp_er'); if(!box) return;
+  const w = tWeight();
+  box.innerHTML = '<div class="tool-head"><h2>🚨 Thẻ cấp cứu nhanh</h2><p>Liều tính sẵn theo cân nặng — <b>kiểm tra lại trước khi dùng</b>.</p>' +
+    '<label class="tool-w">Cân nặng (kg) <input type="number" inputmode="decimal" min="1" step="0.5" value="' + w + '" oninput="tSetWeight(this.value);erBody()"></label></div><div id="erBody"></div>';
+  erBody();
+}
+function erBody(){
+  const b = document.getElementById('erBody'); if(!b) return;
+  const w = tWeight();
+  b.innerHTML = ER_CARDS.map(c => '<details class="tool-card"' + (c.id === 'acls' ? ' open' : '') + '><summary>' + c.t + '</summary><div class="tool-card-body">' +
+    rt(['Liều / xử trí'], c.rows(w)) + (c.d && c.d.indexOf(':') < 0 ? '<button type="button" class="tool-link" onclick="goSmartDisease(\'' + c.d + '\')">📋 Mở phác đồ đầy đủ</button>' : (c.d ? '<button type="button" class="tool-link" onclick="goSmartDisease(\'acls\')">📋 Mở phác đồ đầy đủ</button>' : '')) + '</div></details>').join('') +
+    '<p class="tool-note">Nguồn: AHA ACLS 2025, WAO/EAACI phản vệ, UKKA 2023 (tăng K⁺), ADA 2027, AES 2016/ESETT (động kinh), Baveno VII & ACG 2026, đồng thuận NAC 2023. Liều người lớn.</p>';
+}
+
+/* ---------- 2. Liều theo chức năng thận ---------- */
+// [tên, nhóm, [[ngưỡng CrCl dưới, liều]...] sắp từ cao xuống thấp, ghi chú]
+const RN_DRUGS = [
+ ['Enoxaparin (điều trị)','Chống đông',[[30,'1 mg/kg mỗi 12 giờ'],[15,'1 mg/kg mỗi 24 giờ'],[0,'Tránh — dùng heparin không phân đoạn']],'Dự phòng: 40 mg/ngày; CrCl &lt;30: 20 mg/ngày'],
+ ['Apixaban (rung nhĩ)','Chống đông',[[30,'5 mg ×2/ngày (2,5 mg ×2 nếu ≥2: tuổi ≥80, ≤60 kg, Cr ≥1,5 mg/dL)'],[15,'2,5 mg ×2/ngày'],[0,'Không khuyến cáo (EU); thận trọng']],'ESC/EHRA'],
+ ['Rivaroxaban (rung nhĩ)','Chống đông',[[50,'20 mg/ngày (bữa ăn)'],[15,'15 mg/ngày'],[0,'Tránh']],'VTE: 15 mg ×2 × 21 ngày → 20 mg/ngày; tránh khi CrCl &lt;15'],
+ ['Dabigatran (rung nhĩ)','Chống đông',[[50,'150 mg ×2/ngày (110 mg ×2 nếu ≥80 tuổi)'],[30,'150 hoặc 110 mg ×2/ngày theo nguy cơ chảy máu'],[0,'Chống chỉ định']],''],
+ ['Edoxaban (rung nhĩ)','Chống đông',[[50,'60 mg/ngày'],[15,'30 mg/ngày'],[0,'Tránh']],'Cũng giảm 30 mg khi ≤60 kg hoặc dùng ức chế P-gp mạnh'],
+ ['Metformin','Nội tiết',[[45,'Liều đầy đủ'],[30,'Tối đa 1.000 mg/ngày; không khởi trị mới'],[0,'Ngừng']],'Dùng eGFR; ngừng trước thuốc cản quang khi eGFR &lt;30 hoặc AKI'],
+ ['SGLT2i (dapagliflozin/empagliflozin)','Nội tiết',[[20,'Liều chuẩn (10 mg) — lợi ích thận/tim'],[0,'Không khởi trị; có thể tiếp tục đến lọc máu']],'Hiệu quả hạ đường huyết giảm khi eGFR &lt;45'],
+ ['Gabapentin','Thần kinh',[[60,'900–3.600 mg/ngày chia 3'],[30,'400–1.400 mg/ngày chia 2'],[15,'200–700 mg/ngày'],[0,'100–300 mg/ngày; bổ sung sau lọc máu']],''],
+ ['Pregabalin','Thần kinh',[[60,'150–600 mg/ngày'],[30,'75–300 mg/ngày'],[15,'25–150 mg/ngày'],[0,'25–75 mg/ngày']],''],
+ ['Levetiracetam','Thần kinh',[[80,'500–1.500 mg ×2/ngày'],[50,'500–1.000 mg ×2/ngày'],[30,'250–750 mg ×2/ngày'],[0,'250–500 mg ×2/ngày; thêm 250–500 mg sau lọc máu']],''],
+ ['Morphin','Giảm đau',[[50,'Liều thường'],[30,'Giảm 25–50%, giãn khoảng cách'],[0,'Tránh (tích lũy M6G/M3G) — ưu tiên fentanyl, hydromorphon']],''],
+ ['Tramadol','Giảm đau',[[30,'Liều thường (tối đa 400 mg/ngày)'],[0,'Mỗi 12 giờ, tối đa 200 mg/ngày']],'Nguy cơ co giật, hội chứng serotonin'],
+ ['Piperacillin/tazobactam','Kháng sinh',[[40,'4,5 g mỗi 6 giờ (truyền kéo dài)'],[20,'3,375 g mỗi 6 giờ'],[0,'2,25 g mỗi 6 giờ']],'Nhãn thuốc; nhiễm khuẩn nặng có thể giữ liều cao 48 giờ đầu'],
+ ['Meropenem','Kháng sinh',[[50,'1 g mỗi 8 giờ (2 g mỗi 8 giờ: viêm màng não, Pseudomonas)'],[26,'1 g mỗi 12 giờ'],[10,'500 mg mỗi 12 giờ'],[0,'500 mg mỗi 24 giờ']],''],
+ ['Cefepim','Kháng sinh',[[60,'2 g mỗi 8 giờ'],[30,'2 g mỗi 12 giờ'],[11,'2 g mỗi 24 giờ'],[0,'1 g mỗi 24 giờ']],'Độc thần kinh (lú lẫn, co giật) khi không chỉnh liều'],
+ ['Ceftazidim','Kháng sinh',[[51,'1–2 g mỗi 8 giờ'],[31,'1 g mỗi 12 giờ'],[16,'1 g mỗi 24 giờ'],[0,'500 mg mỗi 24 giờ']],'Theo nhãn thuốc'],
+ ['Ceftriaxon','Kháng sinh',[[0,'Không cần chỉnh liều (tối đa 2 g/ngày khi suy gan + suy thận)']],''],
+ ['Vancomycin','Kháng sinh',[[50,'Nạp 20–35 mg/kg, duy trì 15–20 mg/kg mỗi 8–12 giờ'],[20,'Nạp như trên, duy trì mỗi 24 giờ'],[0,'Nạp, sau đó dùng theo nồng độ']],'Chỉnh theo AUC 400–600 (TDM)'],
+ ['Levofloxacin','Kháng sinh',[[50,'750 mg mỗi 24 giờ'],[20,'750 mg mỗi 48 giờ'],[0,'750 mg, sau đó 500 mg mỗi 48 giờ']],''],
+ ['Ciprofloxacin','Kháng sinh',[[50,'500–750 mg ×2/ngày uống; 400 mg TM mỗi 8–12 giờ'],[30,'250–500 mg mỗi 12 giờ'],[0,'500 mg mỗi 24 giờ']],''],
+ ['TMP-SMX','Kháng sinh',[[30,'Liều thường'],[15,'Giảm 50%'],[0,'Tránh (trừ điều trị PCP có theo dõi)']],'Tăng K⁺, tăng creatinin giả'],
+ ['Nitrofurantoin','Kháng sinh',[[30,'100 mg ×2/ngày × 5 ngày'],[0,'Tránh']],'Beers 2023'],
+ ['Aciclovir TM','Kháng virus',[[50,'5–10 mg/kg mỗi 8 giờ'],[25,'Mỗi 12 giờ'],[10,'Mỗi 24 giờ'],[0,'50% liều mỗi 24 giờ']],'Bù dịch đủ; độc thận, thần kinh'],
+ ['Oseltamivir','Kháng virus',[[60,'75 mg ×2/ngày'],[30,'30 mg ×2/ngày'],[10,'30 mg/ngày'],[0,'30 mg sau mỗi lần lọc máu']],''],
+ ['Fluconazol','Kháng nấm',[[50,'Liều thường'],[0,'Liều nạp bình thường, sau đó 50% liều']],''],
+ ['Colchicin (cơn gout)','Khác',[[30,'1,2 mg rồi 0,6 mg sau 1 giờ'],[0,'0,6 mg × 1 lần, không lặp lại trong 2 tuần; tránh dự phòng dài hạn']],'Tương tác CYP3A4/P-gp (clarithromycin, ciclosporin)'],
+ ['Allopurinol','Khác',[[30,'Khởi đầu 100 mg/ngày, tăng 100 mg mỗi 2–4 tuần theo urat'],[0,'Khởi đầu 50 mg/ngày, tăng chậm']],'HLA-B*5801 trước điều trị ở người châu Á'],
+ ['Digoxin','Tim mạch',[[50,'125–250 µg/ngày'],[0,'62,5 µg/ngày hoặc cách ngày; theo dõi nồng độ (0,5–0,9 ng/mL)']],''],
+ ['Spironolacton','Tim mạch',[[30,'12,5–50 mg/ngày (K⁺ ≤5,0)'],[0,'Tránh']],'Kiểm tra K⁺, creatinin sau 1 tuần'],
+ ['Famotidin','Tiêu hóa',[[50,'20–40 mg ×2/ngày'],[0,'Giảm 50% liều hoặc dùng mỗi 48 giờ']],'Lú lẫn ở người già suy thận']
+];
+function rnCalc(){
+  const g = id => document.getElementById(id);
+  const age = parseFloat(g('rnAge').value), w = parseFloat(g('rnW').value), sex = g('rnSex').value, u = g('rnU').value;
+  let cr = parseFloat(g('rnCr').value);
+  if(!(age > 0 && w > 0 && cr > 0)) return null;
+  const crMg = u === 'umol' ? cr / 88.4 : cr;
+  let c = (140 - age) * w / (72 * crMg); if(sex === 'f') c *= 0.85;
+  // CKD-EPI 2021
+  const k = sex === 'f' ? 0.7 : 0.9, a = sex === 'f' ? -0.241 : -0.302;
+  const egfr = 142 * Math.pow(Math.min(crMg / k, 1), a) * Math.pow(Math.max(crMg / k, 1), -1.2) * Math.pow(0.9938, age) * (sex === 'f' ? 1.012 : 1);
+  return {crcl: c, egfr: egfr};
+}
+function rnRender(){
+  const box = document.getElementById('tp_renal'); if(!box) return;
+  if(!box.dataset.ready){ box.dataset.ready = '1';
+    box.innerHTML = '<div class="tool-head"><h2>🫘 Chỉnh liều theo chức năng thận</h2><p>Cockcroft–Gault (CrCl) dùng cho phần lớn nhãn thuốc; eGFR CKD-EPI 2021 cho metformin/SGLT2i.</p></div>' +
+      '<div class="inf-grid"><label class="inf-f"><span>Tuổi</span><input id="rnAge" type="number" value="65" oninput="rnUpdate()"></label>' +
+      '<label class="inf-f"><span>Cân nặng (kg)</span><input id="rnW" type="number" value="' + tWeight() + '" oninput="rnUpdate()"></label>' +
+      '<label class="inf-f"><span>Giới</span><select id="rnSex" onchange="rnUpdate()"><option value="m">Nam</option><option value="f">Nữ</option></select></label>' +
+      '<label class="inf-f"><span>Creatinin</span><div class="tool-inline"><input id="rnCr" type="number" step="any" value="110" oninput="rnUpdate()"><select id="rnU" onchange="rnUpdate()"><option value="umol">µmol/L</option><option value="mg">mg/dL</option></select></div></label></div>' +
+      '<div id="rnOut"></div><input id="rnQ" class="tool-search" type="search" placeholder="Lọc thuốc: vancomycin, apixaban…" oninput="rnUpdate()"><div id="rnTable"></div>' +
+      '<p class="tool-note">Nguồn: nhãn thuốc (FDA/EMA), KDIGO 2024, ESC/EHRA DOAC, IDSA, Beers 2023. Cân nặng: dùng cân nặng hiệu chỉnh khi BMI &gt;30. CrCl không chính xác khi chức năng thận thay đổi nhanh (AKI).</p>';
+  }
+  rnUpdate();
+}
+function rnUpdate(){
+  const r = rnCalc(); const out = document.getElementById('rnOut'), tb = document.getElementById('rnTable'); if(!out || !tb) return;
+  const c = r ? r.crcl : null;
+  out.innerHTML = r ? '<div class="inf-result"><div class="inf-big"><b>' + tRound(r.crcl,0) + '</b> mL/phút <span class="inf-sub">CrCl (Cockcroft–Gault)</span></div><div class="inf-sub">eGFR CKD-EPI 2021: <b>' + tRound(r.egfr,0) + '</b> mL/phút/1,73 m²</div></div>' : '<div class="inf-warn">Nhập tuổi, cân nặng, creatinin.</div>';
+  const q = (typeof stripVN === 'function') ? stripVN(document.getElementById('rnQ').value || '') : '';
+  const rows = RN_DRUGS.filter(d => !q || stripVN(d[0] + ' ' + d[1]).indexOf(q) >= 0).map(d => {
+    const useE = /Metformin|SGLT2/.test(d[0]); const v = r ? (useE ? r.egfr : r.crcl) : null;
+    let cur = -1; if(v != null){ cur = d[2].findIndex(b => v >= b[0]); }
+    const bands = d[2].map((b, i) => { const hi = i === 0 ? '' : ' &lt;' + d[2][i-1][0]; const lab = (b[0] > 0 ? '≥' + b[0] : '') + (hi && b[0] > 0 ? ' –' + hi : hi); return '<div class="rn-band' + (i === cur ? ' cur' : '') + '"><span>' + (lab || 'mọi mức') + '</span><span>' + b[1] + '</span></div>'; }).join('');
+    return '<div class="rn-drug"><div class="rn-name">' + d[0] + ' <span>' + d[1] + (useE ? ' · theo eGFR' : '') + '</span></div>' + bands + (d[3] ? '<div class="rn-note">' + d[3] + '</div>' : '') + '</div>';
+  }).join('');
+  tb.innerHTML = rows || '<p class="empty-hint">Không có thuốc phù hợp.</p>';
+}
+
+/* ---------- 3. Tương tác thuốc ---------- */
+// tag: qt, cyp3a4i (ức chế mạnh), cyp3a4ind (cảm ứng), k (tăng K), bleed, sero (serotonin), cns (ức chế TKTW), nephro, brady, p_gp_i
+const DDI_DRUGS = {
+ 'amiodarone':['Amiodaron',['qt','brady','cyp3a4i_mod','cyp2c9i','pgpi_amio']], 'sotalol':['Sotalol',['qt','brady']], 'haloperidol':['Haloperidol',['qt']], 'ondansetron':['Ondansetron',['qt','sero']],
+ 'levofloxacin':['Levofloxacin',['qt','fq']], 'moxifloxacin':['Moxifloxacin',['qt','fq']], 'ciprofloxacin':['Ciprofloxacin',['qt','fq','cyp1a2i']], 'azithromycin':['Azithromycin',['qt']],
+ 'clarithromycin':['Clarithromycin',['qt','cyp3a4i','pgpi']], 'erythromycin':['Erythromycin',['qt','cyp3a4i']], 'fluconazole':['Fluconazol',['qt','cyp3a4i_mod','cyp2c9i']], 'itraconazole':['Itraconazol',['cyp3a4i','pgpi']],
+ 'voriconazole':['Voriconazol',['qt','cyp3a4i']], 'ketoconazole':['Ketoconazol',['cyp3a4i','pgpi']], 'ritonavir':['Ritonavir (Paxlovid)',['cyp3a4i','pgpi']], 'citalopram':['Citalopram/Escitalopram',['qt','sero','bleed_mild']],
+ 'sertraline':['Sertralin/Fluoxetin',['sero','bleed_mild']], 'tramadol':['Tramadol',['sero','cns']], 'linezolid':['Linezolid',['sero_maoi']], 'fentanyl':['Fentanyl',['sero','cns','cyp3a4s']],
+ 'morphine':['Morphin/Oxycodon',['cns']], 'benzo':['Benzodiazepin',['cns']], 'gabapentin':['Gabapentin/Pregabalin',['cns']], 'quetiapine':['Quetiapin',['qt','cns','cyp3a4s']],
+ 'simvastatin':['Simvastatin/Lovastatin',['statin3a4']], 'atorvastatin':['Atorvastatin',['statin3a4_mod']], 'rosuvastatin':['Rosuvastatin',['statin_other']], 'colchicine':['Colchicin',['colch']],
+ 'warfarin':['Warfarin',['warf','bleed']], 'apixaban':['Apixaban/Rivaroxaban',['doac3a4','bleed']], 'dabigatran':['Dabigatran/Edoxaban',['doacpgp','bleed']], 'clopidogrel':['Clopidogrel',['clop','bleed']],
+ 'ticagrelor':['Ticagrelor',['tica','bleed']], 'aspirin':['Aspirin',['bleed','nsaidlike']], 'nsaid':['NSAID (ibuprofen, diclofenac…)',['bleed','nsaid','nephro']], 'prednisolone':['Corticoid toàn thân',['steroid']],
+ 'acei':['ACEi/ARB',['k','raas']], 'spironolactone':['Spironolacton/Eplerenon',['k']], 'tmpsmx':['TMP-SMX',['k','mtxint','cyp2c9i']], 'kcl':['Kali clorid/bổ sung K',['k']],
+ 'diuretic':['Lợi tiểu thiazid/quai',['lowk']], 'digoxin':['Digoxin',['dig','brady']], 'verapamil':['Verapamil/Diltiazem',['brady','cyp3a4i_mod','pgpi']], 'betablocker':['Chẹn beta',['brady']],
+ 'methotrexate':['Methotrexat',['mtx']], 'allopurinol':['Allopurinol/Febuxostat',['xo']], 'azathioprine':['Azathioprin/6-MP',['aza']], 'lithium':['Lithi',['li']],
+ 'sildenafil':['Sildenafil/Tadalafil',['pde5']], 'nitrate':['Nitrat (NTG, ISMN)',['nitrate']], 'omeprazole':['Omeprazol/Esomeprazol',['ppi2c19']], 'rifampicin':['Rifampicin',['ind']],
+ 'carbamazepine':['Carbamazepin/Phenytoin',['ind']], 'tacrolimus':['Tacrolimus/Ciclosporin',['cni','nephro','k']], 'aminoglycoside':['Aminoglycosid',['nephro']], 'vancomycin':['Vancomycin',['nephro']],
+ 'metformin':['Metformin',['metf']], 'contrast':['Thuốc cản quang iod',['contrast']], 'insulin':['Insulin/Sulfonylurê',['hypo']], 'macrolide_fq_hypo':['(—)',[]],
+ 'sofosbuvir':['Sofosbuvir',['sof']], 'theophylline':['Theophyllin',['theo']], 'valproate':['Valproat',['vpa']], 'meropenem':['Carbapenem',['carba']]
+};
+delete DDI_DRUGS['macrolide_fq_hypo'];
+const DDI_RULES = [
+ // [tagA, tagB, mức (3 nặng/CCĐ, 2 tránh/thận trọng, 1 theo dõi), mô tả]
+ ['qt','qt',2,'Cộng hưởng kéo dài QT → xoắn đỉnh. Tránh phối hợp hoặc đo QTc, giữ K⁺ ≥4, Mg²⁺ ≥2 mg/dL.'],
+ ['statin3a4','cyp3a4i',3,'Ức chế CYP3A4 mạnh làm tăng nồng độ simvastatin/lovastatin nhiều lần → tiêu cơ vân. Chống chỉ định — tạm ngừng statin hoặc đổi rosuvastatin/pravastatin.'],
+ ['statin3a4','cyp3a4i_mod',2,'Amiodaron/verapamil/diltiazem/fluconazol tăng simvastatin: giới hạn simvastatin ≤20 mg (amiodaron) hoặc ≤10 mg (verapamil/diltiazem), hoặc đổi statin.'],
+ ['statin3a4_mod','cyp3a4i',2,'Tăng nồng độ atorvastatin — dùng liều thấp nhất (≤20 mg) hoặc tạm ngừng khi dùng clarithromycin/itraconazol/ritonavir.'],
+ ['colch','cyp3a4i',3,'Colchicin + ức chế CYP3A4/P-gp mạnh → ngộ độc colchicin gây tử vong, nhất là suy thận. Tránh hoặc giảm liều mạnh.'],
+ ['colch','pgpi',3,'Colchicin + ức chế P-gp (clarithromycin, ciclosporin, verapamil) → ngộ độc colchicin.'],
+ ['colch','cni',3,'Ciclosporin/tacrolimus tăng colchicin → bệnh cơ, ngộ độc.'],
+ ['doac3a4','cyp3a4i',2,'Ức chế CYP3A4 + P-gp mạnh tăng nồng độ apixaban/rivaroxaban → chảy máu. Tránh (rivaroxaban) hoặc giảm liều apixaban 50% theo chỉ định.'],
+ ['doac3a4','ind',3,'Rifampicin/carbamazepin/phenytoin giảm mạnh nồng độ DOAC → mất hiệu quả. Tránh phối hợp.'],
+ ['doacpgp','pgpi_amio',2,'Amiodaron tăng nồng độ dabigatran/edoxaban — theo dõi, cân nhắc giảm liều theo nhãn.'],
+ ['doacpgp','pgpi',2,'Ức chế P-gp (verapamil, clarithromycin, amiodaron, dronedarone) tăng dabigatran/edoxaban — giảm liều theo nhãn hoặc tránh.'],
+ ['doacpgp','ind',3,'Rifampicin giảm nồng độ dabigatran/edoxaban — tránh.'],
+ ['warf','cyp2c9i',3,'Fluconazol, TMP-SMX, amiodaron ức chế chuyển hóa warfarin → INR tăng vọt (amiodaron: kéo dài nhiều tuần). Giảm liều warfarin 25–50%, kiểm tra INR sau 3–5 ngày.'],
+ ['warf','ind',2,'Thuốc cảm ứng men giảm tác dụng warfarin — tăng liều, theo dõi INR; nguy cơ chảy máu khi ngừng thuốc cảm ứng.'],
+ ['warf','fq',2,'Fluoroquinolon có thể tăng INR — kiểm tra INR.'],
+ ['warf','cyp3a4i',2,'Macrolid/azole tăng INR — kiểm tra INR trong 3–5 ngày.'],
+ ['bleed','bleed',2,'Cộng hưởng nguy cơ chảy máu (đặc biệt chống đông + kháng tiểu cầu/NSAID). Dùng khi có chỉ định rõ, thêm PPI, thời gian ngắn nhất.'],
+ ['bleed','bleed_mild',1,'SSRI làm giảm chức năng tiểu cầu — tăng chảy máu tiêu hóa khi phối hợp chống đông/NSAID; cân nhắc PPI.'],
+ ['nsaid','steroid',2,'NSAID + corticoid tăng nguy cơ loét/XHTH — thêm PPI.'],
+ ['nsaid','raas',2,'"Triple whammy" (NSAID + ACEi/ARB ± lợi tiểu) → tổn thương thận cấp, tăng K⁺. Tránh, nhất là người già/mất nước.'],
+ ['nsaid','li',3,'NSAID tăng lithi máu → ngộ độc. Tránh hoặc theo dõi nồng độ.'],
+ ['nsaid','mtx',3,'NSAID giảm thải methotrexat liều cao → độc tủy, thận.'],
+ ['k','k',2,'Cộng hưởng tăng kali máu — kiểm tra K⁺ và creatinin trong 1 tuần; tránh ở eGFR thấp.'],
+ ['raas','li',2,'ACEi/ARB tăng lithi máu — theo dõi nồng độ lithi.'],
+ ['lowk','li',2,'Lợi tiểu thiazid tăng lithi máu 25–40% — giảm liều, theo dõi.'],
+ ['lowk','dig',2,'Hạ K⁺/Mg²⁺ do lợi tiểu làm tăng độc tính digoxin.'],
+ ['lowk','qt',2,'Hạ K⁺/Mg²⁺ do lợi tiểu làm tăng nguy cơ xoắn đỉnh với thuốc kéo dài QT.'],
+ ['dig','cyp3a4i_mod',2,'Amiodaron, verapamil tăng nồng độ digoxin ~50–100% — giảm liều digoxin 30–50%, đo nồng độ.'],
+ ['dig','pgpi',2,'Clarithromycin, itraconazol, verapamil (ức chế P-gp) tăng digoxin — theo dõi nồng độ.'],
+ ['brady','brady',2,'Cộng hưởng nhịp chậm/block nhĩ thất (chẹn beta + verapamil/diltiazem, amiodaron, digoxin). Tránh verapamil/diltiazem TM cùng chẹn beta.'],
+ ['sero','sero',2,'Nguy cơ hội chứng serotonin (sốt, rung giật cơ, kích động) — theo dõi; tránh liều cao.'],
+ ['sero','sero_maoi',3,'Linezolid (ức chế MAO) + thuốc serotonergic → hội chứng serotonin. Tránh, hoặc ngừng SSRI và theo dõi sát nếu bắt buộc dùng linezolid.'],
+ ['cns','cns',2,'Ức chế hô hấp/TKTW cộng hưởng (opioid + benzodiazepin/gabapentinoid) — liều thấp nhất, theo dõi SpO₂, có naloxon.'],
+ ['mtx','mtxint',3,'TMP-SMX + methotrexat → suy tủy nặng (cùng ức chế folat, giảm thải). Tránh.'],
+ ['xo','aza',3,'Allopurinol/febuxostat ức chế xanthine oxidase → azathioprin/6-MP tích lũy gây suy tủy. Tránh hoặc giảm azathioprin còn 25% liều, theo dõi CTM.'],
+ ['pde5','nitrate',3,'PDE5i + nitrat → tụt HA nặng. Chống chỉ định (sildenafil trong 24 giờ, tadalafil trong 48 giờ).'],
+ ['clop','ppi2c19',1,'Omeprazol/esomeprazol ức chế CYP2C19 giảm hoạt hóa clopidogrel — ưu tiên pantoprazol.'],
+ ['tica','cyp3a4i',3,'Ức chế CYP3A4 mạnh tăng ticagrelor → chảy máu. Chống chỉ định.'],
+ ['tica','ind',2,'Thuốc cảm ứng CYP3A4 giảm hiệu quả ticagrelor — tránh.'],
+ ['cni','cyp3a4i',3,'Ức chế CYP3A4 tăng mạnh tacrolimus/ciclosporin → độc thận, thần kinh. Giảm liều, đo nồng độ đáy.'],
+ ['cni','ind',3,'Rifampicin/carbamazepin giảm nồng độ tacrolimus/ciclosporin → thải ghép. Tránh hoặc tăng liều theo nồng độ.'],
+ ['nephro','nephro',2,'Cộng hưởng độc thận — theo dõi creatinin, nồng độ thuốc; tránh phối hợp khi có thể.'],
+ ['fq','steroid',2,'Fluoroquinolon + corticoid tăng nguy cơ đứt gân Achilles (nhất là &gt;60 tuổi).'],
+ ['fq','hypo',2,'Fluoroquinolon gây rối loạn đường huyết (hạ đường huyết nặng với sulfonylurê/insulin).'],
+ ['metf','contrast',1,'Cản quang iod: tạm ngừng metformin khi eGFR &lt;30, AKI hoặc chụp ĐM; dùng lại sau 48 giờ nếu chức năng thận ổn định.'],
+ ['sof','cyp3a4i_mod',3,'Sofosbuvir + amiodaron → nhịp chậm nặng, ngừng tim. Chống chỉ định.'],
+ ['theo','cyp1a2i',2,'Ciprofloxacin tăng theophyllin → co giật, loạn nhịp. Giảm liều theophyllin, đo nồng độ.'],
+ ['vpa','carba',3,'Carbapenem làm giảm nồng độ valproat 60–90% trong vài giờ → co giật. Tránh, đổi kháng sinh hoặc thuốc chống động kinh.'],
+ ['quetiapine','cyp3a4i',2,'Ức chế CYP3A4 tăng quetiapin — giảm liều còn 1/6.'],
+ ['cyp3a4s','cyp3a4i',2,'Ức chế CYP3A4 tăng fentanyl → ức chế hô hấp. Theo dõi, giảm liều.']
+];
+let ddiSel = [];
+function ddiTagsOf(id){ return (DDI_DRUGS[id] || ['',[]])[1].concat([id]); }
+function ddiRender(){
+  const box = document.getElementById('tp_ddi'); if(!box) return;
+  if(!box.dataset.ready){ box.dataset.ready = '1';
+    box.innerHTML = '<div class="tool-head"><h2>⚠️ Kiểm tra tương tác thuốc</h2><p>Chọn ≥2 thuốc đang dùng. Dữ liệu do Sổ tay tự biên soạn — chỉ gồm các tương tác quan trọng thường gặp, <b>không đầy đủ</b>.</p></div>' +
+      '<div id="ddiSel" class="ys-selected"></div><div id="ddiRes"></div><input class="tool-search" id="ddiQ" type="search" placeholder="Lọc thuốc…" oninput="ddiRender()"><div id="ddiPick" class="inf-chips"></div>';
+  }
+  const q = (typeof stripVN === 'function') ? stripVN((document.getElementById('ddiQ') || {}).value || '') : '';
+  const ids = Object.keys(DDI_DRUGS).filter(k => !q || stripVN(DDI_DRUGS[k][0] + ' ' + k).indexOf(q) >= 0).sort((a,b) => DDI_DRUGS[a][0].localeCompare(DDI_DRUGS[b][0], 'vi'));
+  document.getElementById('ddiPick').innerHTML = ids.map(k => '<button type="button" class="inf-chip' + (ddiSel.indexOf(k) >= 0 ? ' on' : '') + '" onclick="ddiToggle(\'' + k + '\')">' + DDI_DRUGS[k][0] + '</button>').join('');
+  document.getElementById('ddiSel').innerHTML = ddiSel.length ? ddiSel.map(k => '<span class="ys-sel">' + DDI_DRUGS[k][0] + '<button type="button" onclick="ddiToggle(\'' + k + '\')">×</button></span>').join('') + '<button type="button" class="ys-clear" onclick="ddiSel=[];ddiRender()">Xóa hết</button>' : '<span class="ys-hint">Chưa chọn thuốc.</span>';
+  const res = document.getElementById('ddiRes');
+  if(ddiSel.length < 2){ res.innerHTML = ''; return; }
+  const hits = [];
+  for(let i = 0; i < ddiSel.length; i++) for(let j = i + 1; j < ddiSel.length; j++){
+    const A = ddiTagsOf(ddiSel[i]), Bt = ddiTagsOf(ddiSel[j]); const seen = {};
+    DDI_RULES.forEach(r => { if((A.indexOf(r[0]) >= 0 && Bt.indexOf(r[1]) >= 0) || (A.indexOf(r[1]) >= 0 && Bt.indexOf(r[0]) >= 0)){ if(!seen[r[3]]){ seen[r[3]] = 1; hits.push({a: ddiSel[i], b: ddiSel[j], s: r[2], t: r[3]}); } } });
+  }
+  hits.sort((x, y) => y.s - x.s);
+  const lab = {3:['ys-bad','⛔ Nghiêm trọng / chống chỉ định'],2:['ys-warn','⚠️ Tránh hoặc cần điều chỉnh'],1:['ys-info','ℹ️ Theo dõi']};
+  res.innerHTML = hits.length ? '<div class="ddi-list">' + hits.map(x => '<div class="ddi-item s' + x.s + '"><div class="ddi-pair">' + DDI_DRUGS[x.a][0] + ' + ' + DDI_DRUGS[x.b][0] + ' <span>' + lab[x.s][1] + '</span></div><div>' + x.t + '</div></div>').join('') + '</div>'
+    : '<div class="ddi-none">✅ Không thấy tương tác quan trọng trong dữ liệu của Sổ tay (không có nghĩa là an toàn tuyệt đối — kiểm tra thêm nguồn chuyên khoa/dược sĩ).</div>';
+}
+function ddiToggle(k){ const i = ddiSel.indexOf(k); if(i >= 0) ddiSel.splice(i, 1); else ddiSel.push(k); ddiRender(); }
+
+/* ---------- 4. Kháng sinh theo ổ nhiễm ---------- */
+const ABX = [
+ {g:'Hô hấp', items:[
+  ['Viêm phổi cộng đồng — ngoại trú','Khỏe mạnh: amoxicillin 1 g ×3 hoặc doxycyclin 100 mg ×2. Bệnh đồng mắc: amoxicillin-clavulanat 875/125 ×2 (hoặc cefpodoxim) + macrolid/doxycyclin, hoặc levofloxacin 750 mg','5 ngày (ổn định ≥48 giờ)','cap'],
+  ['Viêm phổi cộng đồng — nội trú','Ceftriaxon 1–2 g/ngày + azithromycin 500 mg/ngày (hoặc levofloxacin 750 mg đơn trị). Nặng/ICU: β-lactam + macrolid; thêm vancomycin/linezolid nếu nguy cơ MRSA, piperacillin-tazobactam/cefepim nếu nguy cơ Pseudomonas','3–5 ngày (không nặng), ≥5–7 ngày (nặng)','cap'],
+  ['Viêm phổi bệnh viện/thở máy','Piperacillin-tazobactam 4,5 g ×4 hoặc cefepim 2 g ×3 hoặc meropenem 1 g ×3 ± vancomycin/linezolid (MRSA) ± aminoglycosid (nguy cơ đa kháng cao)','7 ngày','hap_vap'],
+  ['Đợt cấp COPD (đàm mủ)','Amoxicillin-clavulanat, doxycyclin hoặc azithromycin; levofloxacin khi nguy cơ Pseudomonas','5 ngày','copd']]},
+ {g:'Tiết niệu', items:[
+  ['Viêm bàng quang không biến chứng (nữ)','Nitrofurantoin 100 mg ×2 × 5 ngày; fosfomycin 3 g liều đơn; TMP-SMX 960 mg ×2 × 3 ngày (nếu kháng &lt;20%); pivmecillinam 400 mg ×3 × 3–5 ngày','3–5 ngày','uti'],
+  ['Viêm thận–bể thận / NKTN có biến chứng','Ceftriaxon 1–2 g/ngày, hoặc fluoroquinolon (nếu nhạy); nghi ESBL: ertapenem 1 g/ngày; sốc: carbapenem ± aminoglycosid','7 ngày (FQ/β-lactam khi đáp ứng nhanh — IDSA 2025)','uti'],
+  ['Viêm tuyến tiền liệt cấp','Ciprofloxacin/levofloxacin hoặc TMP-SMX theo cấy','2–4 tuần','uti']]},
+ {g:'Ổ bụng – gan mật', items:[
+  ['Nhiễm khuẩn ổ bụng cộng đồng','Ceftriaxon + metronidazol, hoặc amoxicillin-clavulanat (nhẹ), hoặc piperacillin-tazobactam (nặng)','4 ngày sau kiểm soát ổ nhiễm (STOP-IT)','diverticulitis'],
+  ['Viêm đường mật / viêm túi mật','Độ I: ceftriaxon ± metronidazol; độ II–III: piperacillin-tazobactam hoặc cefepim + metronidazol; bệnh viện: meropenem ± vancomycin','4–7 ngày sau dẫn lưu','cholecystitis'],
+  ['Viêm phúc mạc nguyên phát (SBP)','Ceftriaxon 2 g/ngày hoặc cefotaxim 2 g ×3 + albumin 1,5 g/kg ngày 1 & 1 g/kg ngày 3','5–7 ngày','cirrhosis'],
+  ['C. difficile','Fidaxomicin 200 mg ×2 hoặc vancomycin uống 125 mg ×4','10 ngày','cdiff']]},
+ {g:'Da – mô mềm – xương khớp', items:[
+  ['Viêm mô bào không mủ','Cefalexin 500 mg ×4 hoặc amoxicillin-clavulanat; TM: cefazolin 1–2 g ×3','5–6 ngày (kéo dài nếu chậm đáp ứng)',''],
+  ['Áp xe da','Rạch tháo mủ; kháng sinh khi &gt;2 cm, sốt, suy giảm miễn dịch: TMP-SMX hoặc doxycyclin (phủ MRSA)','5–7 ngày',''],
+  ['Viêm cân mạc hoại tử','Phẫu thuật cắt lọc khẩn + vancomycin + piperacillin-tazobactam (hoặc meropenem) + clindamycin 900 mg ×3 (ức chế độc tố)','Theo phẫu thuật',''],
+  ['Viêm khớp nhiễm khuẩn','Vancomycin + ceftriaxon (nghi lậu: ceftriaxon 1 g/ngày); chỉnh theo cấy dịch khớp','2–6 tuần (ngắn hơn sau rửa khớp)','septic_arthritis']]},
+ {g:'Toàn thân – thần kinh', items:[
+  ['Nhiễm khuẩn huyết/sốc chưa rõ ổ','Trong 1 giờ: piperacillin-tazobactam hoặc cefepim hoặc meropenem (nguy cơ ESBL) + vancomycin (nguy cơ MRSA); cân nhắc kháng nấm nếu nguy cơ cao','Theo ổ nhiễm, đánh giá xuống thang mỗi ngày','sepsis'],
+  ['Viêm màng não vi khuẩn (người lớn)','Dexamethason 10 mg ×4 (trước/cùng kháng sinh) + ceftriaxon 2 g ×2 + vancomycin; &gt;50 tuổi/suy giảm miễn dịch: thêm ampicillin 2 g ×6 (Listeria)','10–14 ngày (phế cầu), 21 ngày (Listeria)',''],
+  ['Sốt giảm bạch cầu hạt','Cefepim 2 g ×3 hoặc piperacillin-tazobactam 4,5 g ×4 hoặc meropenem; thêm vancomycin nếu nhiễm trùng catheter, da, viêm phổi, huyết động không ổn','Đến khi hết sốt và BC hạt &gt;0,5 G/L',''],
+  ['Viêm nội tâm mạc (kinh nghiệm, van tự nhiên)','Ampicillin + (flu)cloxacillin + gentamicin, hoặc vancomycin + ceftriaxon; van nhân tạo: vancomycin + gentamicin + rifampicin','4–6 tuần (có thể chuyển uống — POET)','ie']]}
+];
+function abxRender(){
+  const box = document.getElementById('tp_abx'); if(!box || box.dataset.ready) return; box.dataset.ready = '1';
+  box.innerHTML = '<div class="tool-head"><h2>🦠 Kháng sinh kinh nghiệm theo ổ nhiễm</h2><p>Người lớn, chức năng thận bình thường. <b>Chỉnh theo kháng sinh đồ, dịch tễ kháng thuốc tại chỗ và chức năng thận</b> (xem tab Liều theo thận). Ưu tiên thời gian ngắn theo bằng chứng.</p></div>' +
+    ABX.map(g => '<details class="tool-card" open><summary>' + g.g + '</summary><div class="tool-card-body">' + g.items.map(it => '<div class="abx-item"><div class="abx-t">' + it[0] + '</div><div>' + it[1] + '</div><div class="abx-d">⏱ ' + it[2] + (it[3] ? ' · <a href="javascript:void(0)" onclick="goSmartDisease(\'' + it[3] + '\')">mở phác đồ</a>' : '') + '</div></div>').join('') + '</div></details>').join('') +
+    '<p class="tool-note">Nguồn: ATS/IDSA 2019 & ATS 2025 (CAP), IDSA/ATS 2016 (HAP/VAP), IDSA 2025 (UTI có biến chứng), IDSA/SIS & STOP-IT (ổ bụng), Tokyo 2018, AASLD/Baveno, IDSA 2014 (da mô mềm), SSC 2026, ESCMID/IDSA viêm màng não, ESC 2023 VNTM.</p>';
+}
+
+/* ---------- 5. POCUS ---------- */
+const POCUS = [
+ ['eFAST (chấn thương)','6 cửa sổ: khoang Morison (gan–thận), lách–thận, trên xương mu (Douglas), dưới mũi ức (màng ngoài tim), hai bên phổi trước (trượt màng phổi)','Dịch tự do vùng thấp; tràn dịch màng ngoài tim; mất trượt màng phổi + "điểm phổi" = tràn khí màng phổi'],
+ ['BLUE protocol (khó thở cấp)','Điểm BLUE trên/dưới, PLAPS; kết hợp siêu âm TM chi dưới','<b>Hồ sơ A</b> (đường A + trượt) + DVT → thuyên tắc phổi; hồ sơ A không DVT + PLAPS → viêm phổi; <b>hồ sơ B</b> (≥3 đường B lan tỏa hai bên) → phù phổi; hồ sơ A + mất trượt + điểm phổi → tràn khí; A/B hoặc C (đông đặc) → viêm phổi'],
+ ['RUSH (sốc không rõ nguyên nhân)','"Bơm" (tim), "Bình" (thể tích: TM chủ dưới, ổ bụng, màng phổi), "Ống" (ĐMC bụng, TM sâu)','Giảm co bóp → sốc tim; TMCD xẹp + tim tăng động → giảm thể tích/phân bố; thất phải giãn → PE; tràn dịch + đè sụp thất phải → chèn ép; ĐMC &gt;3 cm → phình/vỡ'],
+ ['FoCUS — tim cơ bản','Cạnh ức trục dọc/ngang, 4 buồng mỏm, dưới sườn','Co bóp thất trái (bình thường/giảm/giảm nặng), tỉ lệ thất phải/thất trái &gt;1 (giãn), dấu McConnell, vách liên thất dẹt (hình chữ D), tràn dịch màng ngoài tim'],
+ ['Tĩnh mạch chủ dưới','Dưới sườn, đo cách nhĩ phải 2 cm','&lt;2,1 cm + xẹp &gt;50% → áp lực nhĩ phải thấp (~3); &gt;2,1 cm + xẹp &lt;50% → cao (~15). <b>Không dùng đơn độc</b> để dự báo đáp ứng dịch (thở máy, tăng áp lực ổ bụng)'],
+ ['Huyết khối TM sâu 2 điểm','Ép đầu dò tại TM đùi chung (gốc TM hiển lớn) và TM khoeo','TM không xẹp hoàn toàn khi ép = DVT; âm tính + Wells thấp/D-dimer âm → loại trừ; không chẩn đoán được TM cẳng chân'],
+ ['Siêu âm phổi — tràn dịch màng phổi','Góc sườn hoành, tư thế ngồi','Dấu "sinus", dịch trống âm (dịch thấm hoặc tiết); có vách, cặn lợn cợn/tăng âm → dịch tiết/mủ; ước lượng thể tích: khoảng cách lá thành–lá tạng (mm) × 20 = mL'],
+ ['Thận – tiết niệu','Hai thận, bàng quang','Ứ nước thận (độ 1–3) gợi ý tắc nghẽn/sỏi; thể tích bàng quang = D × R × C × 0,52; sau tiểu &gt;100–150 mL → bí tiểu'],
+ ['Túi mật – đường mật','Dưới sườn phải','Sỏi + thành dày &gt;3 mm + dịch quanh túi mật + Murphy siêu âm → viêm túi mật; ống mật chủ &gt;6 mm (tăng theo tuổi, sau cắt túi mật) → tắc mật'],
+ ['ĐMC bụng','Từ mũi ức đến chạc ba chủ chậu, đo ngoài–ngoài','≥3 cm = phình; &gt;5,5 cm (nam), &gt;5,0 cm (nữ) hoặc có triệu chứng → can thiệp'],
+ ['Hướng dẫn thủ thuật','Đặt catheter TM trung tâm, chọc dịch màng phổi/ổ bụng, đường truyền ngoại vi khó','Giảm biến chứng (chọc động mạch, tràn khí); khuyến cáo dùng siêu âm thường quy khi đặt CVC TM cảnh trong']
+];
+function pocusRender(){
+  const box = document.getElementById('tp_pocus'); if(!box || box.dataset.ready) return; box.dataset.ready = '1';
+  box.innerHTML = '<div class="tool-head"><h2>🔎 POCUS — Siêu âm tại giường</h2><p>Tra nhanh các protocol & dấu hiệu chính tại cấp cứu/nội khoa.</p></div>' +
+    rt(['Kỹ thuật / vị trí','Dấu hiệu & diễn giải'], POCUS) +
+    '<div class="tool-card-body">' + rt(['Dấu hiệu phổi'],[
+      ['Trượt màng phổi (lung sliding)','Có → loại trừ tràn khí tại điểm khám; M-mode "bờ biển"'],
+      ['Dấu "mã vạch" (barcode)','Mất trượt; kèm "điểm phổi" (lung point) = đặc hiệu tràn khí'],
+      ['Đường A','Phổi thông khí bình thường (hoặc tràn khí, hen/COPD, PE)'],
+      ['Đường B','≥3 đường/khoang liên sườn = hội chứng mô kẽ; lan tỏa 2 bên → phù phổi/ARDS; khu trú → viêm phổi/đụng dập'],
+      ['Đông đặc + khí phế quản đồ động','Viêm phổi (khí phế quản tĩnh → xẹp phổi)']]) + '</div>' +
+    '<p class="tool-note">Nguồn: Lichtenstein BLUE protocol (Chest 2008), Perera RUSH (2010), ASE/ACEP FoCUS, ACEP Ultrasound Guidelines 2023, ESC/ESVS (ĐMC), ACCP (thủ thuật).</p>';
+}
+
+/* ---------- 6. Sao lưu / khôi phục ---------- */
+function bkKeys(){ const out = []; try{ for(let i = 0; i < localStorage.length; i++){ const k = localStorage.key(i); if(k && (k.indexOf('yk_') === 0 || k.indexOf('inf_') === 0)) out.push(k); } }catch(e){} return out; }
+function bkRender(){
+  const box = document.getElementById('tp_backup'); if(!box) return;
+  const ks = bkKeys(); const nNote = ks.filter(k => k.indexOf('yk_note_') === 0).length;
+  box.innerHTML = '<div class="tool-head"><h2>💾 Sao lưu & khôi phục dữ liệu cá nhân</h2><p>Ghi chú, bài/thang điểm yêu thích, lịch sử tìm, cài đặt chỉ lưu trên thiết bị này. Xuất ra tệp để chuyển sang máy khác hoặc giữ phòng khi xóa dữ liệu trình duyệt.</p></div>' +
+    '<div class="inf-result"><div>📝 Ghi chú: <b>' + nNote + '</b> · Mục dữ liệu: <b>' + ks.length + '</b></div></div>' +
+    '<div class="note-actions"><button type="button" onclick="bkExport()">⬇️ Xuất tệp sao lưu (.json)</button><label class="bk-import">⬆️ Nhập tệp sao lưu<input type="file" accept=".json,application/json" onchange="bkImport(this.files[0])" hidden></label><button type="button" onclick="openNotesList()">🗂 Xem ghi chú</button></div><div id="bkMsg" class="tool-note"></div>';
+}
+function bkExport(){
+  const data = {app:'so-tay-lam-sang', at: new Date().toISOString(), items:{}};
+  bkKeys().forEach(k => { try{ data.items[k] = localStorage.getItem(k); }catch(e){} });
+  const blob = new Blob([JSON.stringify(data, null, 1)], {type:'application/json'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'so-tay-sao-luu-' + new Date().toISOString().slice(0,10) + '.json';
+  document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  const m = document.getElementById('bkMsg'); if(m) m.textContent = '✓ Đã tạo tệp sao lưu.';
+}
+function bkImport(f){
+  if(!f) return; const r = new FileReader();
+  r.onload = function(){ let n = 0; try{ const d = JSON.parse(r.result); if(!d || d.app !== 'so-tay-lam-sang' || !d.items) throw 0;
+      Object.keys(d.items).forEach(k => { if(/^(yk_|inf_)/.test(k) && typeof d.items[k] === 'string'){ localStorage.setItem(k, d.items[k]); n++; } });
+      bkRender(); const m = document.getElementById('bkMsg'); if(m) m.textContent = '✓ Đã khôi phục ' + n + ' mục. Tải lại trang để áp dụng cài đặt.';
+    }catch(e){ const m = document.getElementById('bkMsg'); if(m) m.textContent = '⚠️ Tệp không hợp lệ.'; } };
+  r.readAsText(f);
+}
 
 function switchMainTab(tab) {
   const v1 = document.getElementById('viewPhacDo');
@@ -19576,7 +20349,7 @@ function switchMainTab(tab) {
   if(vY){ vY.style.display = (tab === 'ysite') ? '' : 'none'; if(tab === 'ysite' && typeof ysInit === 'function') ysInit(); }
   if(bY) bY.classList.toggle('active-main', tab === 'ysite');
   const vI = document.getElementById('viewInfusion'); const bI = document.getElementById('tabInfusion');
-  if(vI){ vI.style.display = (tab === 'infusion') ? '' : 'none'; if(tab === 'infusion' && typeof infInit === 'function') infInit(); }
+  if(vI){ vI.style.display = (tab === 'infusion') ? '' : 'none'; if(tab === 'infusion' && typeof toolInit === 'function') toolInit(); }
   if(bI) bI.classList.toggle('active-main', tab === 'infusion');
   if(v2) v2.style.display = (tab === 'thangdiem') ? '' : 'none';
   if(v3) {
@@ -19591,7 +20364,7 @@ function switchMainTab(tab) {
 
   if(qs){
     if(tab === 'infusion'){
-      qs.placeholder = 'Lọc thuốc: noradrenalin, dobutamin, sandostatin…';
+      qs.placeholder = 'Lọc thuốc trong công cụ đang mở…';
     } else if(tab === 'ysite'){
       qs.placeholder = 'Lọc thuốc truyền: noradrenalin, ceftriaxon, furosemid…';
     } else if(tab === 'ai'){
@@ -20181,13 +20954,21 @@ function calcScoreNow() {
 <!-- VIEW TÍNH TỐC ĐỘ TRUYỀN -->
 <div id="viewInfusion" style="display:none;">
   <div class="inf-wrap">
+    <div id="toolBar" class="tool-bar" role="tablist"></div>
+    <div id="tp_inf">
+    <div class="inf-modes inf-topmode"><button type="button" id="infModeDrug" class="on" onclick="infTop('drug')">💊 Thuốc – bơm tiêm</button><button type="button" id="infModeFluid" onclick="infTop('fluid')">🕒 Dịch truyền – thời gian</button></div>
+    <div id="infFluid" style="display:none"></div>
+    <div id="infDrugWrap">
     <div class="inf-head">
       <h2>💧 Tính tốc độ truyền thuốc (bơm tiêm điện / máy truyền dịch)</h2>
       <p>Chọn thuốc → nhập cân nặng, cách pha và liều để ra tốc độ mL/h; hoặc nhập mL/h để suy ra liều đang chạy. Kèm bảng <b>thụ thể được kích hoạt theo liều</b> và bảng chuẩn độ nhanh.</p>
     </div>
     <div id="infPicker"></div>
     <div id="infCalc"></div>
+    </div>
     <div class="inf-disc">Công cụ hỗ trợ tính toán, dữ liệu tự biên soạn từ nhãn thuốc và hướng dẫn thông dụng (SSC 2021, AHA/ACLS, ADA 2024, AASLD/Baveno VII…). Ranh giới liều–thụ thể chỉ gần đúng. <b>Luôn kiểm tra chéo với y lệnh, nồng độ pha chuẩn của khoa và thư viện thuốc của bơm</b> trước khi chạy.</div>
+    </div>
+    <div id="tp_er" style="display:none"></div><div id="tp_renal" style="display:none"></div><div id="tp_ddi" style="display:none"></div><div id="tp_abx" style="display:none"></div><div id="tp_pocus" style="display:none"></div><div id="tp_backup" style="display:none"></div>
   </div>
 </div>
 
